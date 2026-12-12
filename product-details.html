@@ -1,0 +1,2163 @@
+<!doctype html>
+<html lang="vi" class="scroll-smooth">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Mè Xửng Dẻo Thiên Hương — Hương Huế</title>
+		<link rel="icon" href="assets/images/logo.svg" sizes="any" type="image/svg+xml" />
+
+		<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+		<script id="tailwind-config">
+			/** @type {import('tailwindcss').Config} */
+			globalThis.tailwind = globalThis.tailwind || {};
+			globalThis.tailwind.config = {
+				darkMode: "class",
+				theme: {
+					extend: {
+						colors: {
+							"imperial-purple": "#6B2D5C",
+							"imperial-gold": "#D4A017",
+							"brick-red": "#B5442E",
+							"cream-bg": "#FBF6EC",
+							"ink-text": "#2E2327",
+							primary: "#6B2D5C",
+							"on-primary": "#FFFFFF",
+							"primary-container": "#FFECF5",
+							"on-primary-container": "#3A0130",
+							secondary: "#D4A017",
+							"on-secondary": "#261A00",
+							"secondary-container": "#FFEFD5",
+							"on-secondary-container": "#402D00",
+							tertiary: "#B5442E",
+							"on-tertiary": "#FFFFFF",
+							"tertiary-container": "#FFEDE9",
+							"on-tertiary-container": "#650B00",
+							surface: "#FBF6EC",
+							"on-surface": "#2E2327",
+							"surface-container-lowest": "#FFFFFF",
+							"surface-container-low": "#F5F0E6",
+							"surface-container": "#E7E2D8",
+							"on-surface-variant": "#50434B",
+							outline: "#82737B",
+							"outline-variant": "#E7E2D8",
+							error: "#BA1A1A",
+							"on-error": "#FFFFFF",
+						},
+						borderRadius: {
+							sm: "4px",
+							DEFAULT: "8px",
+							md: "12px",
+							lg: "16px",
+							xl: "24px",
+							full: "9999px",
+						},
+						spacing: {
+							"gutter-xs": "4px",
+							"gutter-sm": "8px",
+							"gutter-md": "16px",
+							"gutter-lg": "24px",
+							"gutter-xl": "32px",
+							section: "48px",
+							"section-lg": "64px",
+							"page-margin": "24px",
+						},
+						fontFamily: {
+							display: ['"Playfair Display"', "sans-serif"],
+							headline: ['"Playfair Display"', "sans-serif"],
+							title: ['"Nunito"', "sans-serif"],
+							body: ['"Nunito"', "sans-serif"],
+							label: ['"Nunito"', "sans-serif"],
+						},
+						fontSize: {
+							"display-lg": ["48px", { lineHeight: "56px", letterSpacing: "-0.5px", fontWeight: "700" }],
+							"display-lg-mobile": [
+								"32px",
+								{ lineHeight: "40px", letterSpacing: "-0.25px", fontWeight: "700" },
+							],
+							"headline-lg": [
+								"34px",
+								{ lineHeight: "42px", letterSpacing: "-0.25px", fontWeight: "700" },
+							],
+							"headline-lg-mobile": [
+								"26px",
+								{ lineHeight: "34px", letterSpacing: "-0.15px", fontWeight: "700" },
+							],
+							"headline-md": ["24px", { lineHeight: "32px", letterSpacing: "0px", fontWeight: "600" }],
+							"title-lg": ["20px", { lineHeight: "28px", letterSpacing: "0px", fontWeight: "600" }],
+							"title-md": ["16px", { lineHeight: "24px", letterSpacing: "0px", fontWeight: "700" }],
+							"body-lg": ["16px", { lineHeight: "26px", letterSpacing: "0px", fontWeight: "400" }],
+							"body-md": ["14px", { lineHeight: "22px", letterSpacing: "0px", fontWeight: "400" }],
+							"label-lg": ["14px", { lineHeight: "20px", letterSpacing: "0.25px", fontWeight: "700" }],
+							"label-sm": ["12px", { lineHeight: "16px", letterSpacing: "0.3px", fontWeight: "700" }],
+						},
+						transitionDuration: {
+							"state-change": "150ms",
+							"card-hover": "200ms",
+						},
+						transitionDelay: {
+							"state-change": "0ms",
+							"card-hover": "0ms",
+						},
+						transitionTimingFunction: {
+							"state-change": "ease-out",
+							"card-hover": "cubic-bezier(0.2, 0, 0, 1)",
+						},
+					},
+				},
+			};
+			if (typeof module !== "undefined") module.exports = globalThis.tailwind.config;
+		</script>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap"
+			rel="stylesheet"
+		/>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+			rel="stylesheet"
+		/>
+		<style>
+			.material-symbols-outlined,
+			.material-symbols-rounded,
+			.material-symbols-sharp,
+			.material-icons {
+				display: inline-block;
+				width: 1em;
+				height: 1em;
+				line-height: 1 !important;
+				box-sizing: content-box;
+				overflow: hidden;
+				white-space: nowrap;
+				direction: ltr;
+				vertical-align: middle;
+			}
+		</style>
+	</head>
+	<body class="bg-surface text-on-surface font-body antialiased pb-20 lg:pb-0">
+		<div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+			<!-- 1. Shared Sticky Header -->
+			<header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+				<div
+					class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl h-20 flex items-center justify-between gap-gutter-md"
+				>
+					<a
+						href="index.html"
+						class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded"
+					>
+						<svg
+							width="44"
+							height="44"
+							viewBox="0 0 48 48"
+							fill="none"
+							xmlns="http://www.w3.org/2000/svg"
+							aria-hidden="true"
+							class="shrink-0"
+						>
+							<circle cx="24" cy="24" r="22" fill="#6B2D5C" stroke="#D4A017" stroke-width="2"></circle>
+							<path
+								d="M11 24C15 21 19 17 24 14C29 17 33 21 37 24"
+								stroke="#D4A017"
+								stroke-width="2"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+							></path>
+							<path d="M15 24H33V27H15V24Z" fill="#D4A017"></path>
+							<path
+								d="M19 17.5C21 16 27 16 29 17.5"
+								stroke="#FBF6EC"
+								stroke-width="1.5"
+								stroke-linecap="round"
+							></path>
+							<path
+								d="M12 31.5C15.5 29.5 19.5 33.5 24 31.5C28.5 29.5 32.5 33.5 36 31.5"
+								stroke="#FBF6EC"
+								stroke-width="1.75"
+								stroke-linecap="round"
+							></path>
+							<path
+								d="M14 36C17.5 34.2 21 37.5 24 36C27 34.5 30.5 37.5 34 36"
+								stroke="#D4A017"
+								stroke-width="1.5"
+								stroke-linecap="round"
+							></path>
+						</svg>
+						<div class="flex flex-col">
+							<span
+								class="font-headline text-title-lg text-primary leading-none"
+								data-design-text-token="title-lg"
+								>Hương Huế</span
+							>
+							<span
+								class="font-body text-label-sm text-tertiary tracking-widest uppercase mt-0.5"
+								data-design-text-token="label-sm"
+								>ĐẶC SẢN CỐ ĐÔ</span
+							>
+						</div>
+					</a>
+
+					<nav aria-label="Điều hướng chính" class="hidden lg:flex items-center gap-gutter-lg">
+						<a
+							href="index.html"
+							class="font-body text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change whitespace-nowrap"
+							data-design-text-token="label-lg"
+							>Trang chủ</a
+						>
+						<a
+							href="products.html"
+							class="font-body text-label-lg text-primary border-b-2 border-secondary pb-1 whitespace-nowrap"
+							data-design-text-token="label-lg"
+							>Sản phẩm</a
+						>
+						<a
+							href="gift-sets.html"
+							class="font-body text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change whitespace-nowrap"
+							data-design-text-token="label-lg"
+							>Set quà</a
+						>
+						<a
+							href="stories.html"
+							class="font-body text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change whitespace-nowrap"
+							data-design-text-token="label-lg"
+							>Câu chuyện Huế</a
+						>
+						<a
+							href="contact.html"
+							class="font-body text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change whitespace-nowrap"
+							data-design-text-token="label-lg"
+							>Liên hệ</a
+						>
+					</nav>
+
+					<div class="flex items-center gap-gutter-sm">
+						<label
+							data-component-id="input-field-icon"
+							data-component-type="input-field"
+							data-component-variant="with-icon"
+							class="relative hidden md:flex items-center w-56 xl:w-64"
+						>
+							<span class="sr-only">Tìm kiếm đặc sản</span>
+							<span
+								class="material-symbols-outlined absolute left-3 text-on-surface-variant text-title-lg pointer-events-none"
+								aria-hidden="true"
+								>search</span
+							>
+							<input
+								type="search"
+								placeholder="Tìm mè xửng, trà sen..."
+								class="w-full rounded-full border border-outline-variant bg-surface-container-low pl-10 pr-gutter-md py-2 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:bg-surface-container-lowest focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none"
+							/>
+						</label>
+
+						<button
+							data-component-id="button-icon"
+							data-component-type="button"
+							data-component-variant="icon"
+							type="button"
+							aria-label="Giỏ hàng"
+							class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant transition-colors duration-state-change ease-state-change hover:bg-primary-container hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary shrink-0"
+						>
+							<span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+							<span
+								id="cart-count-badge"
+								data-component-id="badge-numeric"
+								data-component-type="badge"
+								data-component-variant="numeric"
+								role="status"
+								aria-hidden="true"
+								class="absolute -top-1 -right-1 inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-tertiary text-on-tertiary font-body text-label-sm tabular-nums"
+							>
+								<span data-design-text-token="label-sm" class="text-label-sm">2</span>
+							</span>
+						</button>
+
+						<div class="hidden sm:flex items-center gap-gutter-xs">
+							<a
+								href="auth.html"
+								data-component-id="button-secondary"
+								data-component-type="button"
+								data-component-variant="secondary"
+								class="inline-flex items-center justify-center px-gutter-md py-2 rounded bg-surface-container-lowest text-primary border border-secondary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-secondary-container whitespace-nowrap"
+							>
+								<span data-design-text-token="label-lg">Đăng nhập</span>
+							</a>
+							<a
+								href="auth.html?tab=register"
+								data-component-id="button-primary"
+								data-component-type="button"
+								data-component-variant="primary"
+								class="inline-flex items-center justify-center px-gutter-md py-2 rounded bg-primary text-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:opacity-90 whitespace-nowrap"
+							>
+								<span data-design-text-token="label-lg">Đăng ký</span>
+							</a>
+						</div>
+
+						<button
+							id="mobile-menu-btn"
+							type="button"
+							aria-label="Mở menu điều hướng"
+							aria-expanded="false"
+							aria-controls="mobile-nav-drawer"
+							class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant"
+						>
+							<span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+						</button>
+					</div>
+				</div>
+
+				<div
+					id="mobile-nav-drawer"
+					class="hidden lg:hidden border-t border-outline-variant bg-surface-container-lowest px-gutter-md py-gutter-md"
+				>
+					<div class="flex flex-col gap-gutter-sm">
+						<a
+							href="index.html"
+							class="py-2 font-body text-label-lg text-on-surface"
+							data-design-text-token="label-lg"
+							>Trang chủ</a
+						>
+						<a
+							href="products.html"
+							class="py-2 font-body text-label-lg text-primary"
+							data-design-text-token="label-lg"
+							>Sản phẩm</a
+						>
+						<a
+							href="gift-sets.html"
+							class="py-2 font-body text-label-lg text-on-surface"
+							data-design-text-token="label-lg"
+							>Set quà</a
+						>
+						<a
+							href="stories.html"
+							class="py-2 font-body text-label-lg text-on-surface"
+							data-design-text-token="label-lg"
+							>Câu chuyện Huế</a
+						>
+						<a
+							href="contact.html"
+							class="py-2 font-body text-label-lg text-on-surface"
+							data-design-text-token="label-lg"
+							>Liên hệ</a
+						>
+					</div>
+				</div>
+			</header>
+
+			<main class="flex-1">
+				<div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-gutter-xl flex flex-col gap-section">
+					<!-- Breadcrumb -->
+					<nav aria-label="Breadcrumb" class="flex flex-wrap items-center gap-gutter-xs">
+						<a
+							href="index.html"
+							class="font-body text-body-md text-on-surface-variant hover:text-primary"
+							data-design-text-token="body-md"
+							>Trang chủ</a
+						>
+						<span class="material-symbols-outlined text-body-md text-on-surface-variant" aria-hidden="true"
+							>chevron_right</span
+						>
+						<a
+							href="products.html"
+							class="font-body text-body-md text-on-surface-variant hover:text-primary"
+							data-design-text-token="body-md"
+							>Sản phẩm</a
+						>
+						<span class="material-symbols-outlined text-body-md text-on-surface-variant" aria-hidden="true"
+							>chevron_right</span
+						>
+						<a
+							id="breadcrumb-category"
+							href="products.html"
+							class="font-body text-body-md text-on-surface-variant hover:text-primary"
+							data-design-text-token="body-md"
+							>Bánh &amp; Kẹo</a
+						>
+						<span class="material-symbols-outlined text-body-md text-on-surface-variant" aria-hidden="true"
+							>chevron_right</span
+						>
+						<span
+							id="breadcrumb-product"
+							class="font-body text-label-lg text-primary"
+							aria-current="page"
+							data-design-text-token="label-lg"
+							>Mè Xửng Dẻo Thiên Hương</span
+						>
+					</nav>
+
+					<!-- Two-Column Top Section -->
+					<section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+						<!-- Left: Large Product Image + 4 Thumbnails -->
+						<div class="lg:col-span-6 flex flex-col gap-gutter-md">
+							<div
+								class="rounded-md overflow-hidden border border-outline-variant bg-surface-container-lowest shadow-sm aspect-[4/3]"
+							>
+								<img
+									id="main-product-image"
+									src="assets/images/me-xung.jpg"
+									alt="Mè Xửng Dẻo Thiên Hương"
+									class="w-full h-full object-cover"
+								/>
+							</div>
+
+							<div id="product-thumbs" class="grid grid-cols-4 gap-gutter-sm">
+								<button
+									type="button"
+									data-thumb-src="assets/images/me-xung.jpg"
+									aria-label="Ảnh 1: Mè xửng cắt miếng"
+									class="thumb-btn rounded overflow-hidden border-2 border-primary aspect-[4/3] bg-surface-container-lowest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary"
+								>
+									<img
+										src="assets/images/me-xung.jpg"
+										alt="Mè xửng cắt miếng"
+										class="w-full h-full object-cover"
+									/>
+								</button>
+								<button
+									type="button"
+									data-thumb-src="assets/images/me-xung-hat-me.jpg"
+									aria-label="Ảnh 2: Cận cảnh hạt mè và lạc"
+									class="thumb-btn rounded overflow-hidden border border-outline-variant aspect-[4/3] bg-surface-container-lowest hover:border-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary"
+								>
+									<img
+										src="assets/images/me-xung-hat-me.jpg"
+										alt="Cận cảnh hạt mè và lạc"
+										class="w-full h-full object-cover"
+									/>
+								</button>
+								<button
+									type="button"
+									data-thumb-src="assets/images/hop-qua-ngu-vi.jpg"
+									aria-label="Ảnh 3: Hộp quà tím ánh vàng"
+									class="thumb-btn rounded overflow-hidden border border-outline-variant aspect-[4/3] bg-surface-container-lowest hover:border-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary"
+								>
+									<img
+										src="assets/images/hop-qua-ngu-vi.jpg"
+										alt="Hộp quà tím ánh vàng"
+										class="w-full h-full object-cover"
+									/>
+								</button>
+								<button
+									type="button"
+									data-thumb-src="assets/images/tra-sen.jpg"
+									aria-label="Ảnh 4: Thưởng thức cùng trà sen"
+									class="thumb-btn rounded overflow-hidden border border-outline-variant aspect-[4/3] bg-surface-container-lowest hover:border-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary"
+								>
+									<img
+										src="assets/images/tra-sen.jpg"
+										alt="Thưởng thức cùng trà sen"
+										class="w-full h-full object-cover"
+									/>
+								</button>
+							</div>
+						</div>
+
+						<!-- Right: Product Info & Actions -->
+						<div class="lg:col-span-6 flex flex-col gap-gutter-md">
+							<div>
+								<span
+									id="product-badge"
+									data-component-id="badge-status"
+									data-component-type="badge"
+									data-component-variant="status"
+									role="status"
+									class="inline-flex items-center px-3 py-1 rounded-full bg-tertiary text-on-tertiary font-body text-label-sm"
+								>
+									<span data-design-text-token="label-sm">Đặc sản</span>
+								</span>
+							</div>
+
+							<h1
+								id="product-title"
+								class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-surface"
+								data-design-text-token="headline-lg"
+							>
+								Mè Xửng Dẻo Thiên Hương
+							</h1>
+
+							<div class="flex flex-wrap items-center gap-gutter-md">
+								<div class="flex items-center gap-1.5">
+									<div class="flex items-center text-secondary" aria-hidden="true">
+										<span
+											class="material-symbols-outlined text-title-md"
+											style="font-variation-settings: &quot;FILL&quot; 1"
+											>star</span
+										>
+										<span
+											class="material-symbols-outlined text-title-md"
+											style="font-variation-settings: &quot;FILL&quot; 1"
+											>star</span
+										>
+										<span
+											class="material-symbols-outlined text-title-md"
+											style="font-variation-settings: &quot;FILL&quot; 1"
+											>star</span
+										>
+										<span
+											class="material-symbols-outlined text-title-md"
+											style="font-variation-settings: &quot;FILL&quot; 1"
+											>star</span
+										>
+										<span
+											class="material-symbols-outlined text-title-md"
+											style="font-variation-settings: &quot;FILL&quot; 1"
+											>star</span
+										>
+									</div>
+									<span
+										id="product-rating"
+										class="font-body text-label-lg text-on-surface tabular-nums"
+										data-design-text-token="label-lg"
+										>4.9 (142 đánh giá)</span
+									>
+								</div>
+								<span class="h-4 w-px bg-outline-variant" aria-hidden="true"></span>
+								<span
+									id="product-sold"
+									class="font-body text-body-md text-on-surface-variant tabular-nums"
+									data-design-text-token="body-md"
+									>Đã bán 1.420</span
+								>
+							</div>
+
+							<p
+								id="product-price"
+								class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary tabular-nums"
+								data-design-text-token="headline-lg"
+							>
+								45.000đ
+							</p>
+
+							<p
+								id="product-desc"
+								class="font-body text-body-lg text-on-surface-variant text-pretty max-w-prose"
+								data-design-text-token="body-lg"
+							>
+								Món kẹo mè xửng truyền thống được nấu thủ công bởi các gia đình làm nghề lâu năm tại
+								Huế, dẻo thơm vị mạch nha hòa quyện cùng mè rang và lạc bùi béo, hoàn toàn không chất
+								bảo quản.
+							</p>
+
+							<!-- Weight Option Chips -->
+							<div class="flex flex-col gap-gutter-xs pt-gutter-xs">
+								<span class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg"
+									>Trọng lượng:</span
+								>
+								<div id="weight-chips-container" class="flex flex-wrap items-center gap-gutter-sm">
+									<button
+										type="button"
+										data-weight-price="45.000đ"
+										class="weight-chip px-gutter-md py-2 rounded border-2 border-primary bg-primary-container text-on-primary-container font-body text-label-lg"
+										data-design-text-token="label-lg"
+									>
+										Hộp 250g
+									</button>
+									<button
+										type="button"
+										data-weight-price="85.000đ"
+										class="weight-chip px-gutter-md py-2 rounded border border-outline-variant bg-surface-container-lowest text-on-surface font-body text-label-lg hover:border-primary"
+										data-design-text-token="label-lg"
+									>
+										Hộp 500g
+									</button>
+									<button
+										type="button"
+										data-weight-price="165.000đ"
+										class="weight-chip px-gutter-md py-2 rounded border border-outline-variant bg-surface-container-lowest text-on-surface font-body text-label-lg hover:border-primary"
+										data-design-text-token="label-lg"
+									>
+										Hộp quà 1kg
+									</button>
+								</div>
+							</div>
+
+							<!-- Quantity Stepper -->
+							<div class="flex items-center gap-gutter-md pt-gutter-xs">
+								<span class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg"
+									>Số lượng:</span
+								>
+								<div
+									class="inline-flex items-center rounded border border-outline-variant bg-surface-container-lowest"
+								>
+									<button
+										id="qty-minus"
+										type="button"
+										aria-label="Giảm số lượng"
+										class="w-10 h-10 inline-flex items-center justify-center text-on-surface hover:bg-surface-container-low"
+									>
+										<span class="material-symbols-outlined text-title-md" aria-hidden="true"
+											>remove</span
+										>
+									</button>
+									<span
+										id="qty-value"
+										class="w-12 text-center font-body text-title-md text-on-surface tabular-nums"
+										data-design-text-token="title-md"
+										>1</span
+									>
+									<button
+										id="qty-plus"
+										type="button"
+										aria-label="Tăng số lượng"
+										class="w-10 h-10 inline-flex items-center justify-center text-on-surface hover:bg-surface-container-low"
+									>
+										<span class="material-symbols-outlined text-title-md" aria-hidden="true"
+											>add</span
+										>
+									</button>
+								</div>
+							</div>
+
+							<!-- Desktop Action Buttons -->
+							<div class="hidden lg:grid grid-cols-2 gap-gutter-md pt-gutter-sm">
+								<button
+									type="button"
+									data-add-cart
+									data-component-id="button-primary"
+									data-component-type="button"
+									data-component-variant="primary"
+									class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded bg-primary text-on-primary font-body text-label-lg transition-colors duration-state-change hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary"
+								>
+									<span class="material-symbols-outlined text-title-md" aria-hidden="true"
+										>add_shopping_cart</span
+									>
+									<span data-design-text-token="label-lg">Thêm vào giỏ</span>
+								</button>
+
+								<button
+									type="button"
+									data-buy-now
+									class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded bg-secondary text-on-secondary font-body text-label-lg transition-colors duration-state-change hover:bg-secondary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+								>
+									<span class="material-symbols-outlined text-title-md" aria-hidden="true">bolt</span>
+									<span data-design-text-token="label-lg">Mua ngay</span>
+								</button>
+							</div>
+
+							<!-- Trust Icon Row -->
+							<div
+								class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm pt-gutter-md border-t border-outline-variant"
+							>
+								<div class="flex items-center gap-gutter-xs">
+									<span
+										class="material-symbols-outlined text-primary text-title-lg shrink-0"
+										aria-hidden="true"
+										>verified</span
+									>
+									<span
+										class="font-body text-label-sm text-on-surface-variant"
+										data-design-text-token="label-sm"
+										>Chính gốc làng nghề Huế</span
+									>
+								</div>
+								<div class="flex items-center gap-gutter-xs">
+									<span
+										class="material-symbols-outlined text-primary text-title-lg shrink-0"
+										aria-hidden="true"
+										>redeem</span
+									>
+									<span
+										class="font-body text-label-sm text-on-surface-variant"
+										data-design-text-token="label-sm"
+										>Đóng gói chuẩn quà tặng</span
+									>
+								</div>
+								<div class="flex items-center gap-gutter-xs">
+									<span
+										class="material-symbols-outlined text-primary text-title-lg shrink-0"
+										aria-hidden="true"
+										>local_shipping</span
+									>
+									<span
+										class="font-body text-label-sm text-on-surface-variant"
+										data-design-text-token="label-sm"
+										>Giao hàng 24–48 giờ</span
+									>
+								</div>
+							</div>
+						</div>
+					</section>
+
+					<!-- Product Tabs -->
+					<section
+						class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg lg:p-gutter-xl shadow-sm"
+					>
+						<div
+							role="tablist"
+							aria-label="Thông tin chi tiết sản phẩm"
+							class="flex flex-wrap items-center gap-gutter-lg border-b border-outline-variant pb-gutter-sm mb-gutter-lg"
+						>
+							<button
+								role="tab"
+								aria-selected="true"
+								data-tab-target="tab-mo-ta"
+								class="tab-btn font-headline text-title-lg text-primary border-b-2 border-secondary pb-2"
+								data-design-text-token="title-lg"
+							>
+								Mô tả
+							</button>
+							<button
+								role="tab"
+								aria-selected="false"
+								data-tab-target="tab-thanh-phan"
+								class="tab-btn font-headline text-title-lg text-on-surface-variant hover:text-primary pb-2"
+								data-design-text-token="title-lg"
+							>
+								Thành phần &amp; bảo quản
+							</button>
+							<button
+								role="tab"
+								aria-selected="false"
+								data-tab-target="tab-van-chuyen"
+								class="tab-btn font-headline text-title-lg text-on-surface-variant hover:text-primary pb-2"
+								data-design-text-token="title-lg"
+							>
+								Vận chuyển
+							</button>
+							<button
+								role="tab"
+								aria-selected="false"
+								data-tab-target="tab-danh-gia"
+								class="tab-btn font-headline text-title-lg text-on-surface-variant hover:text-primary pb-2"
+								data-design-text-token="title-lg"
+							>
+								Đánh giá (142)
+							</button>
+						</div>
+
+						<!-- Tab 1: Mô tả (Open by default) -->
+						<div id="tab-mo-ta" role="tabpanel" class="flex flex-col gap-gutter-md max-w-prose">
+							<p
+								class="font-body text-body-lg text-on-surface text-pretty"
+								data-design-text-token="body-lg"
+							>
+								Mè Xửng Dẻo Thiên Hương được chế biến theo bí quyết gia truyền trên phố cổ Bao Vinh.
+								Từng mẻ kẹo được sên chậm trên bếp than hồng để đạt độ dẻo dai vừa phải, không dính
+								răng, dậy mùi thơm bùi của đậu phộng rang giòn và hạt mè vàng óng.
+							</p>
+							<p
+								class="font-body text-body-lg text-on-surface text-pretty"
+								data-design-text-token="body-lg"
+							>
+								Vị ngọt thanh từ mạch nha tự nhiên giúp món kẹo trở thành thức quà tao nhã khi nhâm nhi
+								cùng ấm trà sen Tịnh Tâm vào mỗi buổi sáng hay dịp sum họp gia đình.
+							</p>
+
+							<div class="pt-gutter-xs">
+								<h3
+									class="font-body text-title-md text-primary mb-gutter-xs"
+									data-design-text-token="title-md"
+								>
+									Thành phần chính:
+								</h3>
+								<ul
+									class="list-disc pl-5 flex flex-col gap-gutter-xs font-body text-body-md text-on-surface"
+								>
+									<li data-design-text-token="body-md">Mè vàng tuyển chọn rang thơm</li>
+									<li data-design-text-token="body-md">Lạc (đậu phộng) quê giòn bùi</li>
+									<li data-design-text-token="body-md">Đường cát trắng tinh luyện</li>
+									<li data-design-text-token="body-md">Mạch nha truyền thống nguyên chất</li>
+								</ul>
+							</div>
+
+							<div class="rounded bg-surface-container-low border border-outline-variant p-gutter-md">
+								<p class="font-body text-body-md text-on-surface" data-design-text-token="body-md">
+									<strong class="text-primary">Lưu ý bảo quản:</strong> Bảo quản nơi khô ráo, thoáng
+									mát, tránh ánh nắng trực tiếp. Đậy kín túi sau khi mở để giữ độ dẻo thơm trong 30
+									ngày.
+								</p>
+							</div>
+						</div>
+
+						<!-- Tab 2: Thành phần & bảo quản -->
+						<div id="tab-thanh-phan" role="tabpanel" class="hidden flex flex-col gap-gutter-sm max-w-prose">
+							<p class="font-body text-body-lg text-on-surface" data-design-text-token="body-lg">
+								Thành phần 100% tự nhiên: mè, lạc, đường, mạch nha, bột năng. Không chất bảo quản, không
+								phẩm màu tổng hợp.
+							</p>
+							<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+								Hạn sử dụng 45 ngày kể từ ngày sản xuất in trên bao bì.
+							</p>
+						</div>
+
+						<!-- Tab 3: Vận chuyển -->
+						<div id="tab-van-chuyen" role="tabpanel" class="hidden flex flex-col gap-gutter-sm max-w-prose">
+							<p class="font-body text-body-lg text-on-surface" data-design-text-token="body-lg">
+								Đóng gói hút chân không và hộp chống sốc, giao hàng toàn quốc trong 24–48 giờ từ TP.
+								Huế.
+							</p>
+						</div>
+
+						<!-- Tab 4: Đánh giá -->
+						<div id="tab-danh-gia" role="tabpanel" class="hidden flex flex-col gap-gutter-sm max-w-prose">
+							<p class="font-body text-body-lg text-on-surface" data-design-text-token="body-lg">
+								Xem chi tiết 142 đánh giá thực tế từ khách hàng ở mục Đánh giá bên dưới.
+							</p>
+						</div>
+					</section>
+
+					<!-- Reviews Block (Summary Bar Chart 5 to 1 + 3 Customer Reviews) -->
+					<section class="flex flex-col gap-gutter-xl">
+						<div class="flex items-center gap-gutter-sm">
+							<span class="h-px w-8 bg-secondary"></span>
+							<h2
+								class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary"
+								data-design-text-token="headline-lg"
+							>
+								Đánh giá từ khách hàng
+							</h2>
+						</div>
+
+						<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+							<!-- Rating Summary Bar Chart -->
+							<div
+								class="lg:col-span-4 bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md shadow-sm"
+							>
+								<div class="flex items-baseline gap-gutter-sm">
+									<span
+										class="font-headline text-display-lg-mobile lg:text-display-lg text-primary tabular-nums"
+										data-design-text-token="display-lg"
+										>4.9</span
+									>
+									<span
+										class="font-body text-body-md text-on-surface-variant"
+										data-design-text-token="body-md"
+										>/ 5 sao (142 đánh giá)</span
+									>
+								</div>
+
+								<div class="flex flex-col gap-gutter-xs">
+									<div class="flex items-center gap-gutter-sm">
+										<span
+											class="font-body text-label-sm text-on-surface w-10 tabular-nums"
+											data-design-text-token="label-sm"
+											>5 sao</span
+										>
+										<div class="flex-1 h-2.5 rounded-full bg-surface-container overflow-hidden">
+											<div class="h-full bg-secondary rounded-full w-11/12"></div>
+										</div>
+										<span
+											class="font-body text-label-sm text-on-surface-variant w-8 text-right tabular-nums"
+											data-design-text-token="label-sm"
+											>128</span
+										>
+									</div>
+									<div class="flex items-center gap-gutter-sm">
+										<span
+											class="font-body text-label-sm text-on-surface w-10 tabular-nums"
+											data-design-text-token="label-sm"
+											>4 sao</span
+										>
+										<div class="flex-1 h-2.5 rounded-full bg-surface-container overflow-hidden">
+											<div class="h-full bg-secondary rounded-full w-1/6"></div>
+										</div>
+										<span
+											class="font-body text-label-sm text-on-surface-variant w-8 text-right tabular-nums"
+											data-design-text-token="label-sm"
+											>11</span
+										>
+									</div>
+									<div class="flex items-center gap-gutter-sm">
+										<span
+											class="font-body text-label-sm text-on-surface w-10 tabular-nums"
+											data-design-text-token="label-sm"
+											>3 sao</span
+										>
+										<div class="flex-1 h-2.5 rounded-full bg-surface-container overflow-hidden">
+											<div class="h-full bg-secondary rounded-full w-1/12"></div>
+										</div>
+										<span
+											class="font-body text-label-sm text-on-surface-variant w-8 text-right tabular-nums"
+											data-design-text-token="label-sm"
+											>3</span
+										>
+									</div>
+									<div class="flex items-center gap-gutter-sm">
+										<span
+											class="font-body text-label-sm text-on-surface w-10 tabular-nums"
+											data-design-text-token="label-sm"
+											>2 sao</span
+										>
+										<div
+											class="flex-1 h-2.5 rounded-full bg-surface-container overflow-hidden"
+										></div>
+										<span
+											class="font-body text-label-sm text-on-surface-variant w-8 text-right tabular-nums"
+											data-design-text-token="label-sm"
+											>0</span
+										>
+									</div>
+									<div class="flex items-center gap-gutter-sm">
+										<span
+											class="font-body text-label-sm text-on-surface w-10 tabular-nums"
+											data-design-text-token="label-sm"
+											>1 sao</span
+										>
+										<div
+											class="flex-1 h-2.5 rounded-full bg-surface-container overflow-hidden"
+										></div>
+										<span
+											class="font-body text-label-sm text-on-surface-variant w-8 text-right tabular-nums"
+											data-design-text-token="label-sm"
+											>0</span
+										>
+									</div>
+								</div>
+							</div>
+
+							<!-- 3 Customer Reviews -->
+							<div class="lg:col-span-8 flex flex-col gap-gutter-md">
+								<article
+									class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-xs shadow-sm"
+								>
+									<div class="flex items-center justify-between">
+										<p
+											class="font-body text-title-md text-primary"
+											data-design-text-token="title-md"
+										>
+											Chị Thanh Hà
+											<span class="font-body text-label-sm text-on-surface-variant font-normal"
+												>— TP. Hồ Chí Minh</span
+											>
+										</p>
+										<div class="flex items-center text-secondary" aria-label="5 sao">
+											<span
+												class="material-symbols-outlined text-body-md"
+												style="font-variation-settings: &quot;FILL&quot; 1"
+												aria-hidden="true"
+												>star</span
+											>
+											<span
+												class="material-symbols-outlined text-body-md"
+												style="font-variation-settings: &quot;FILL&quot; 1"
+												aria-hidden="true"
+												>star</span
+											>
+											<span
+												class="material-symbols-outlined text-body-md"
+												style="font-variation-settings: &quot;FILL&quot; 1"
+												aria-hidden="true"
+												>star</span
+											>
+											<span
+												class="material-symbols-outlined text-body-md"
+												style="font-variation-settings: &quot;FILL&quot; 1"
+												aria-hidden="true"
+												>star</span
+											>
+											<span
+												class="material-symbols-outlined text-body-md"
+												style="font-variation-settings: &quot;FILL&quot; 1"
+												aria-hidden="true"
+												>star</span
+											>
+										</div>
+									</div>
+									<p
+										class="font-body text-body-md text-on-surface text-pretty"
+										data-design-text-token="body-md"
+									>
+										“Mè xửng dẻo mềm, không bị ngọt gắt như nhiều chỗ khác. Đậu phộng giòn và rất
+										thơm. Mình mua hộp 500g để tiếp khách ngày cuối tuần ai cũng thích.”
+									</p>
+								</article>
+
+								<article
+									class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-xs shadow-sm"
+								>
+									<div class="flex items-center justify-between">
+										<p
+											class="font-body text-title-md text-primary"
+											data-design-text-token="title-md"
+										>
+											Anh Quốc Bảo
+											<span class="font-body text-label-sm text-on-surface-variant font-normal"
+												>— Hà Nội</span
+											>
+										</p>
+										<div class="flex items-center text-secondary" aria-label="5 sao">
+											<span
+												class="material-symbols-outlined text-body-md"
+												style="font-variation-settings: &quot;FILL&quot; 1"
+												aria-hidden="true"
+												>star</span
+											>
+											<span
+												class="material-symbols-outlined text-body-md"
+												style="font-variation-settings: &quot;FILL&quot; 1"
+												aria-hidden="true"
+												>star</span
+											>
+											<span
+												class="material-symbols-outlined text-body-md"
+												style="font-variation-settings: &quot;FILL&quot; 1"
+												aria-hidden="true"
+												>star</span
+											>
+											<span
+												class="material-symbols-outlined text-body-md"
+												style="font-variation-settings: &quot;FILL&quot; 1"
+												aria-hidden="true"
+												>star</span
+											>
+											<span
+												class="material-symbols-outlined text-body-md"
+												style="font-variation-settings: &quot;FILL&quot; 1"
+												aria-hidden="true"
+												>star</span
+											>
+										</div>
+									</div>
+									<p
+										class="font-body text-body-md text-on-surface text-pretty"
+										data-design-text-token="body-md"
+									>
+										“Hộp quà 1kg đóng gói rất chỉn chu, màu tím vàng nhìn sang trọng. Giao hàng từ
+										Huế ra Hà Nội chỉ mất 2 ngày, kẹo vẫn mới tinh.”
+									</p>
+								</article>
+
+								<article
+									class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg flex flex-col gap-gutter-xs shadow-sm"
+								>
+									<div class="flex items-center justify-between">
+										<p
+											class="font-body text-title-md text-primary"
+											data-design-text-token="title-md"
+										>
+											Cô Bích Thủy
+											<span class="font-body text-label-sm text-on-surface-variant font-normal"
+												>— Đà Nẵng</span
+											>
+										</p>
+										<div class="flex items-center text-secondary" aria-label="5 sao">
+											<span
+												class="material-symbols-outlined text-body-md"
+												style="font-variation-settings: &quot;FILL&quot; 1"
+												aria-hidden="true"
+												>star</span
+											>
+											<span
+												class="material-symbols-outlined text-body-md"
+												style="font-variation-settings: &quot;FILL&quot; 1"
+												aria-hidden="true"
+												>star</span
+											>
+											<span
+												class="material-symbols-outlined text-body-md"
+												style="font-variation-settings: &quot;FILL&quot; 1"
+												aria-hidden="true"
+												>star</span
+											>
+											<span
+												class="material-symbols-outlined text-body-md"
+												style="font-variation-settings: &quot;FILL&quot; 1"
+												aria-hidden="true"
+												>star</span
+											>
+											<span
+												class="material-symbols-outlined text-body-md"
+												style="font-variation-settings: &quot;FILL&quot; 1"
+												aria-hidden="true"
+												>star</span
+											>
+										</div>
+									</div>
+									<p
+										class="font-body text-body-md text-on-surface text-pretty"
+										data-design-text-token="body-md"
+									>
+										“Đúng hương vị mè xửng Huế hồi xưa, ăn cùng trà sen nóng rất hợp. Sẽ tiếp tục
+										ủng hộ shop lâu dài.”
+									</p>
+								</article>
+							</div>
+						</div>
+					</section>
+
+					<!-- Related Products (4 cards) -->
+					<section class="flex flex-col gap-gutter-lg">
+						<div class="flex items-center gap-gutter-sm">
+							<span class="h-px w-8 bg-secondary"></span>
+							<h2
+								class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary"
+								data-design-text-token="headline-lg"
+							>
+								Sản phẩm liên quan
+							</h2>
+						</div>
+
+						<div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-md lg:gap-gutter-lg items-stretch">
+							<article
+								data-product-id="banh-ep"
+								data-component-id="card-action"
+								data-component-type="card"
+								data-component-variant="action"
+								class="cursor-pointer bg-surface-container-lowest rounded-md border border-outline-variant overflow-hidden flex flex-col h-full shadow-sm transition-transform duration-card-hover ease-card-hover hover:-translate-y-0.5"
+							>
+								<div class="relative aspect-[4/3] bg-surface-container overflow-hidden">
+									<img
+										src="assets/images/banh-ep-kho.png"
+										alt="Bánh Ép Khô Thuận An"
+										class="w-full h-full object-cover"
+									/>
+									<span
+										data-component-id="badge-ranking"
+										data-component-type="badge"
+										data-component-variant="status"
+										role="status"
+										class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-secondary text-on-secondary font-body text-label-sm"
+									>
+										<span data-design-text-token="label-sm">Top 2</span>
+									</span>
+								</div>
+								<div class="p-gutter-md flex flex-col flex-1 gap-gutter-xs">
+									<h3
+										class="font-headline text-title-lg text-on-surface hover:text-primary transition-colors"
+										data-design-text-token="title-lg"
+									>
+										Bánh Ép Khô Thuận An
+									</h3>
+									<p
+										class="font-body text-title-md text-primary tabular-nums mt-auto"
+										data-design-text-token="title-md"
+									>
+										55.000đ
+									</p>
+									<footer class="pt-gutter-xs">
+										<button
+											type="button"
+											data-add-cart
+											class="inline-flex items-center justify-center gap-gutter-sm w-full px-gutter-md py-2.5 rounded bg-primary text-on-primary font-body text-label-lg hover:opacity-90"
+										>
+											<span class="material-symbols-outlined text-title-md" aria-hidden="true"
+												>add_shopping_cart</span
+											>
+											<span data-design-text-token="label-lg">Thêm vào giỏ</span>
+										</button>
+									</footer>
+								</div>
+							</article>
+
+							<article
+								data-product-id="keo-cau"
+								data-component-id="card-action"
+								data-component-type="card"
+								data-component-variant="action"
+								class="cursor-pointer bg-surface-container-lowest rounded-md border border-outline-variant overflow-hidden flex flex-col h-full shadow-sm transition-transform duration-card-hover ease-card-hover hover:-translate-y-0.5"
+							>
+								<div class="relative aspect-[4/3] bg-surface-container overflow-hidden">
+									<img
+										src="assets/images/keo-cau.jpg"
+										alt="Kẹo Cau Truyền Thống"
+										class="w-full h-full object-cover"
+									/>
+									<span
+										data-component-id="badge-status"
+										data-component-type="badge"
+										data-component-variant="status"
+										role="status"
+										class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-tertiary text-on-tertiary font-body text-label-sm"
+									>
+										<span data-design-text-token="label-sm">Đặc sản</span>
+									</span>
+								</div>
+								<div class="p-gutter-md flex flex-col flex-1 gap-gutter-xs">
+									<h3
+										class="font-headline text-title-lg text-on-surface hover:text-primary transition-colors"
+										data-design-text-token="title-lg"
+									>
+										Kẹo Cau Truyền Thống
+									</h3>
+									<p
+										class="font-body text-title-md text-primary tabular-nums mt-auto"
+										data-design-text-token="title-md"
+									>
+										38.000đ
+									</p>
+									<footer class="pt-gutter-xs">
+										<button
+											type="button"
+											data-add-cart
+											class="inline-flex items-center justify-center gap-gutter-sm w-full px-gutter-md py-2.5 rounded bg-primary text-on-primary font-body text-label-lg hover:opacity-90"
+										>
+											<span class="material-symbols-outlined text-title-md" aria-hidden="true"
+												>add_shopping_cart</span
+											>
+											<span data-design-text-token="label-lg">Thêm vào giỏ</span>
+										</button>
+									</footer>
+								</div>
+							</article>
+
+							<article
+								data-product-id="tra-sen"
+								data-component-id="card-action"
+								data-component-type="card"
+								data-component-variant="action"
+								class="cursor-pointer bg-surface-container-lowest rounded-md border border-outline-variant overflow-hidden flex flex-col h-full shadow-sm transition-transform duration-card-hover ease-card-hover hover:-translate-y-0.5"
+							>
+								<div class="relative aspect-[4/3] bg-surface-container overflow-hidden">
+									<img
+										src="assets/images/tra-sen.jpg"
+										alt="Trà Sen Hồ Tịnh Tâm"
+										class="w-full h-full object-cover"
+									/>
+									<span
+										data-component-id="badge-status"
+										data-component-type="badge"
+										data-component-variant="status"
+										role="status"
+										class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-tertiary text-on-tertiary font-body text-label-sm"
+									>
+										<span data-design-text-token="label-sm">Đặc sản</span>
+									</span>
+								</div>
+								<div class="p-gutter-md flex flex-col flex-1 gap-gutter-xs">
+									<h3
+										class="font-headline text-title-lg text-on-surface hover:text-primary transition-colors"
+										data-design-text-token="title-lg"
+									>
+										Trà Sen Hồ Tịnh Tâm
+									</h3>
+									<p
+										class="font-body text-title-md text-primary tabular-nums mt-auto"
+										data-design-text-token="title-md"
+									>
+										185.000đ
+									</p>
+									<footer class="pt-gutter-xs">
+										<button
+											type="button"
+											data-add-cart
+											class="inline-flex items-center justify-center gap-gutter-sm w-full px-gutter-md py-2.5 rounded bg-primary text-on-primary font-body text-label-lg hover:opacity-90"
+										>
+											<span class="material-symbols-outlined text-title-md" aria-hidden="true"
+												>add_shopping_cart</span
+											>
+											<span data-design-text-token="label-lg">Thêm vào giỏ</span>
+										</button>
+									</footer>
+								</div>
+							</article>
+
+							<article
+								data-product-id="set-ngu-vi"
+								data-component-id="card-action"
+								data-component-type="card"
+								data-component-variant="action"
+								class="cursor-pointer bg-surface-container-lowest rounded-md border border-outline-variant overflow-hidden flex flex-col h-full shadow-sm transition-transform duration-card-hover ease-card-hover hover:-translate-y-0.5"
+							>
+								<div class="relative aspect-[4/3] bg-surface-container overflow-hidden">
+									<img
+										src="assets/images/hop-qua-ngu-vi.jpg"
+										alt="Hộp Quà Ngũ Vị Cố Đô"
+										class="w-full h-full object-cover"
+									/>
+									<span
+										data-component-id="badge-status"
+										data-component-type="badge"
+										data-component-variant="status"
+										role="status"
+										class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-tertiary text-on-tertiary font-body text-label-sm"
+									>
+										<span data-design-text-token="label-sm">Đặc sản</span>
+									</span>
+								</div>
+								<div class="p-gutter-md flex flex-col flex-1 gap-gutter-xs">
+									<h3
+										class="font-headline text-title-lg text-on-surface hover:text-primary transition-colors"
+										data-design-text-token="title-lg"
+									>
+										Hộp Quà Ngũ Vị Cố Đô
+									</h3>
+									<p
+										class="font-body text-title-md text-primary tabular-nums mt-auto"
+										data-design-text-token="title-md"
+									>
+										350.000đ
+									</p>
+									<footer class="pt-gutter-xs">
+										<button
+											type="button"
+											data-add-cart
+											class="inline-flex items-center justify-center gap-gutter-sm w-full px-gutter-md py-2.5 rounded bg-primary text-on-primary font-body text-label-lg hover:opacity-90"
+										>
+											<span class="material-symbols-outlined text-title-md" aria-hidden="true"
+												>add_shopping_cart</span
+											>
+											<span data-design-text-token="label-lg">Thêm vào giỏ</span>
+										</button>
+									</footer>
+								</div>
+							</article>
+						</div>
+					</section>
+				</div>
+			</main>
+
+			<!-- Sticky Bottom Action Bar on Mobile -->
+			<div
+				class="fixed bottom-0 inset-x-0 z-30 lg:hidden bg-surface-container-lowest border-t border-outline-variant p-gutter-sm grid grid-cols-2 gap-gutter-sm shadow-lg"
+			>
+				<button
+					type="button"
+					data-add-cart
+					class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-3 rounded bg-primary text-on-primary font-body text-label-lg"
+					data-design-text-token="label-lg"
+				>
+					<span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+					<span>Thêm vào giỏ</span>
+				</button>
+				<button
+					type="button"
+					data-buy-now
+					class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-3 rounded bg-secondary text-on-secondary font-body text-label-lg"
+					data-design-text-token="label-lg"
+				>
+					<span class="material-symbols-outlined text-title-md" aria-hidden="true">bolt</span>
+					<span>Mua ngay</span>
+				</button>
+			</div>
+
+			<!-- Shared Footer -->
+			<footer id="lien-he" class="bg-primary text-surface border-t-4 border-secondary">
+				<div
+					class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-section grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl"
+				>
+					<div class="flex flex-col gap-gutter-md">
+						<div class="flex items-center gap-gutter-sm">
+							<svg
+								width="40"
+								height="40"
+								viewBox="0 0 48 48"
+								fill="none"
+								xmlns="http://www.w3.org/2000/svg"
+								aria-hidden="true"
+								class="shrink-0"
+							>
+								<circle
+									cx="24"
+									cy="24"
+									r="22"
+									fill="#6B2D5C"
+									stroke="#D4A017"
+									stroke-width="2"
+								></circle>
+								<path
+									d="M11 24C15 21 19 17 24 14C29 17 33 21 37 24"
+									stroke="#D4A017"
+									stroke-width="2"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+								></path>
+								<path d="M15 24H33V27H15V24Z" fill="#D4A017"></path>
+								<path
+									d="M12 31.5C15.5 29.5 19.5 33.5 24 31.5C28.5 29.5 32.5 33.5 36 31.5"
+									stroke="#FBF6EC"
+									stroke-width="1.75"
+									stroke-linecap="round"
+								></path>
+								<path
+									d="M14 36C17.5 34.2 21 37.5 24 36C27 34.5 30.5 37.5 34 36"
+									stroke="#D4A017"
+									stroke-width="1.5"
+									stroke-linecap="round"
+								></path>
+							</svg>
+							<div class="flex flex-col">
+								<span
+									class="font-headline text-title-lg text-on-primary leading-none"
+									data-design-text-token="title-lg"
+									>Hương Huế</span
+								>
+								<span
+									class="font-body text-label-sm text-secondary-container tracking-widest uppercase mt-0.5"
+									data-design-text-token="label-sm"
+									>ĐẶC SẢN CỐ ĐÔ</span
+								>
+							</div>
+						</div>
+						<p
+							class="font-body text-body-md text-secondary-container text-pretty"
+							data-design-text-token="body-md"
+						>
+							Gìn giữ và lan tỏa hương vị ẩm thực cố đô Huế nguyên bản qua từng món đặc sản và hộp quà
+							biếu trang nhã.
+						</p>
+					</div>
+
+					<div class="flex flex-col gap-gutter-sm">
+						<h3
+							class="font-headline text-title-lg text-on-primary mb-gutter-xs"
+							data-design-text-token="title-lg"
+						>
+							Liên kết nhanh
+						</h3>
+						<a
+							href="index.html"
+							class="font-body text-body-md text-secondary-container hover:text-on-primary"
+							data-design-text-token="body-md"
+							>Trang chủ</a
+						>
+						<a
+							href="products.html"
+							class="font-body text-body-md text-secondary-container hover:text-on-primary"
+							data-design-text-token="body-md"
+							>Sản phẩm</a
+						>
+						<a
+							href="gift-sets.html"
+							class="font-body text-body-md text-secondary-container hover:text-on-primary"
+							data-design-text-token="body-md"
+							>Set quà biếu</a
+						>
+						<a
+							href="stories.html"
+							class="font-body text-body-md text-secondary-container hover:text-on-primary"
+							data-design-text-token="body-md"
+							>Câu chuyện Huế</a
+						>
+					</div>
+
+					<div class="flex flex-col gap-gutter-sm">
+						<h3
+							class="font-headline text-title-lg text-on-primary mb-gutter-xs"
+							data-design-text-token="title-lg"
+						>
+							Chính sách
+						</h3>
+						<a
+							href="#doi-tra"
+							class="font-body text-body-md text-secondary-container hover:text-on-primary"
+							data-design-text-token="body-md"
+							>Chính sách đổi trả</a
+						>
+						<a
+							href="#van-chuyen"
+							class="font-body text-body-md text-secondary-container hover:text-on-primary"
+							data-design-text-token="body-md"
+							>Chính sách vận chuyển</a
+						>
+						<a
+							href="#thanh-toan"
+							class="font-body text-body-md text-secondary-container hover:text-on-primary"
+							data-design-text-token="body-md"
+							>Hướng dẫn thanh toán</a
+						>
+						<a
+							href="#bao-quan"
+							class="font-body text-body-md text-secondary-container hover:text-on-primary"
+							data-design-text-token="body-md"
+							>Bảo quản thực phẩm</a
+						>
+					</div>
+
+					<div class="flex flex-col gap-gutter-sm">
+						<h3
+							class="font-headline text-title-lg text-on-primary mb-gutter-xs"
+							data-design-text-token="title-lg"
+						>
+							Liên hệ
+						</h3>
+						<p
+							class="font-body text-body-md text-secondary-container flex items-start gap-gutter-xs"
+							data-design-text-token="body-md"
+						>
+							<span class="material-symbols-outlined text-title-md shrink-0 mt-0.5" aria-hidden="true"
+								>location_on</span
+							>
+							<span>28 Lê Lợi, Phường Phú Hội, TP. Huế</span>
+						</p>
+						<p
+							class="font-body text-body-md text-secondary-container flex items-center gap-gutter-xs tabular-nums"
+							data-design-text-token="body-md"
+						>
+							<span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true"
+								>call</span
+							>
+							<span>0234 3826 999</span>
+						</p>
+						<p
+							class="font-body text-body-md text-secondary-container flex items-center gap-gutter-xs"
+							data-design-text-token="body-md"
+						>
+							<span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true"
+								>mail</span
+							>
+							<span>chao@huonghue.vn</span>
+						</p>
+						<div class="flex items-center gap-gutter-sm pt-gutter-xs">
+							<a
+								href="#facebook"
+								aria-label="Facebook Hương Huế"
+								class="w-9 h-9 rounded-full border border-secondary flex items-center justify-center text-secondary-container hover:bg-secondary hover:text-on-secondary transition-colors duration-state-change"
+							>
+								<span class="material-symbols-outlined text-title-md" aria-hidden="true">public</span>
+							</a>
+							<a
+								href="#instagram"
+								aria-label="Instagram Hương Huế"
+								class="w-9 h-9 rounded-full border border-secondary flex items-center justify-center text-secondary-container hover:bg-secondary hover:text-on-secondary transition-colors duration-state-change"
+							>
+								<span class="material-symbols-outlined text-title-md" aria-hidden="true"
+									>photo_camera</span
+								>
+							</a>
+							<a
+								href="#zalo"
+								aria-label="Zalo Hương Huế"
+								class="w-9 h-9 rounded-full border border-secondary flex items-center justify-center text-secondary-container hover:bg-secondary hover:text-on-secondary transition-colors duration-state-change"
+							>
+								<span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+							</a>
+						</div>
+					</div>
+				</div>
+
+				<div class="border-t border-secondary/40">
+					<div
+						class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-gutter-md flex flex-col sm:flex-row items-center justify-between gap-gutter-xs"
+					>
+						<p class="font-body text-label-sm text-secondary-container" data-design-text-token="label-sm">
+							© 2026 Hương Huế
+						</p>
+						<p class="font-body text-label-sm text-secondary-container" data-design-text-token="label-sm">
+							Tinh hoa ẩm thực &amp; quà biếu Cố Đô
+						</p>
+					</div>
+				</div>
+			</footer>
+		</div>
+
+		<script
+			data-stitch-original-script="45fae809604ba5be===assets/images/me-xung.jpg|||d0526301cf4bf099===assets/images/me-xung-hat-me.jpg|||a91436b7d68e17d1===assets/images/hop-qua-ngu-vi.jpg|||7e7e7d86cedaf8d3===assets/images/tra-sen.jpg|||844cce79f4757a0a===../../images/prod_banh_ep.jpg|||a91436b7d68e17d1===assets/images/hop-qua-ngu-vi.jpg|||7e7e7d86cedaf8d3===assets/images/tra-sen.jpg|||1c79535e749eb000===../../images/prod_set_qua.jpg|||372713c066c2b2ea===../../images/prod_keo_cau.jpg|||d0526301cf4bf099===assets/images/me-xung-hat-me.jpg|||a91436b7d68e17d1===assets/images/hop-qua-ngu-vi.jpg|||7e7e7d86cedaf8d3===assets/images/tra-sen.jpg|||c5aee3d9f6ecff7c===../../images/prod_tre_hue.jpg|||676e86d8886f0dbd===../../images/prod_nem_lua.jpg|||f229c9560a156cdf===../../images/prod_ruoc_hue.jpg|||1c79535e749eb000===../../images/prod_set_qua.jpg|||676e86d8886f0dbd===../../images/prod_nem_lua.jpg|||c5aee3d9f6ecff7c===../../images/prod_tre_hue.jpg|||f229c9560a156cdf===../../images/prod_ruoc_hue.jpg|||1c79535e749eb000===../../images/prod_set_qua.jpg|||f229c9560a156cdf===../../images/prod_ruoc_hue.jpg|||c5aee3d9f6ecff7c===../../images/prod_tre_hue.jpg|||676e86d8886f0dbd===../../images/prod_nem_lua.jpg|||1c79535e749eb000===../../images/prod_set_qua.jpg|||bb333be49b71ec7f===../../images/prod_tra_sen.jpg|||0cf9677a8e80d9c3===../../images/prod_tra_cung_dinh.jpg|||7e7e7d86cedaf8d3===assets/images/tra-sen.jpg|||1c79535e749eb000===../../images/prod_set_qua.jpg|||0cf9677a8e80d9c3===../../images/prod_tra_cung_dinh.jpg|||bb333be49b71ec7f===../../images/prod_tra_sen.jpg|||7e7e7d86cedaf8d3===assets/images/tra-sen.jpg|||1c79535e749eb000===../../images/prod_set_qua.jpg|||99c092ea92b79119===../../images/prod_ca_phe.jpg|||7e7e7d86cedaf8d3===assets/images/tra-sen.jpg|||1c79535e749eb000===../../images/prod_set_qua.jpg|||0cf9677a8e80d9c3===../../images/prod_tra_cung_dinh.jpg|||1c79535e749eb000===../../images/prod_set_qua.jpg|||1406ae52afbb5160===../../images/prod_set_hoang_gia.jpg|||a91436b7d68e17d1===assets/images/hop-qua-ngu-vi.jpg|||06897092d7ca7c18===../../images/prod_set_doanh_nghiep.jpg|||1406ae52afbb5160===../../images/prod_set_hoang_gia.jpg|||1c79535e749eb000===../../images/prod_set_qua.jpg|||06897092d7ca7c18===../../images/prod_set_doanh_nghiep.jpg|||a91436b7d68e17d1===assets/images/hop-qua-ngu-vi.jpg|||06897092d7ca7c18===../../images/prod_set_doanh_nghiep.jpg|||1406ae52afbb5160===../../images/prod_set_hoang_gia.jpg|||1c79535e749eb000===../../images/prod_set_qua.jpg|||a91436b7d68e17d1===assets/images/hop-qua-ngu-vi.jpg"
+		>
+			(function () {
+				var menuBtn = document.getElementById("mobile-menu-btn");
+				var drawer = document.getElementById("mobile-nav-drawer");
+				if (menuBtn && drawer) {
+					menuBtn.addEventListener("click", function () {
+						var isHidden = drawer.classList.contains("hidden");
+						drawer.classList.toggle("hidden");
+						menuBtn.setAttribute("aria-expanded", isHidden ? "true" : "false");
+					});
+				}
+
+				var products = {
+					"me-xung": {
+						title: "Mè Xửng Dẻo Thiên Hương",
+						category: "Bánh & Kẹo",
+						badge: "Đặc sản",
+						badgeClass: "bg-tertiary text-on-tertiary",
+						rating: "4.9 (142 đánh giá)",
+						sold: "Đã bán 1.420",
+						desc: "Món kẹo mè xửng truyền thống được nấu thủ công bởi các gia đình làm nghề lâu năm tại Huế, dẻo thơm vị mạch nha hòa quyện cùng mè rang và lạc bùi béo, hoàn toàn không chất bảo quản.",
+						images: [
+							"assets/images/me-xung.jpg",
+							"assets/images/me-xung-hat-me.jpg",
+							"assets/images/hop-qua-ngu-vi.jpg",
+							"assets/images/tra-sen.jpg",
+						],
+						options: [
+							{ label: "Hộp 250g", price: "45.000đ" },
+							{ label: "Hộp 500g", price: "85.000đ" },
+							{ label: "Hộp quà 1kg", price: "165.000đ" },
+						],
+						tabDesc: [
+							"Mè Xửng Dẻo Thiên Hương được chế biến theo bí quyết gia truyền trên phố cổ Bao Vinh. Từng mẻ kẹo được sên chậm trên bếp than hồng để đạt độ dẻo dai vừa phải, không dính răng, dậy mùi thơm bùi của đậu phộng rang giòn và hạt mè vàng óng.",
+							"Vị ngọt thanh từ mạch nha tự nhiên giúp món kẹo trở thành thức quà tao nhã khi nhâm nhi cùng ấm trà sen Tịnh Tâm vào mỗi buổi sáng hay dịp sum họp gia đình.",
+						],
+						ingredients: [
+							"Mè vàng tuyển chọn rang thơm",
+							"Lạc (đậu phộng) quê giòn bùi",
+							"Đường cát trắng tinh luyện",
+							"Mạch nha truyền thống nguyên chất",
+						],
+					},
+					"banh-ep": {
+						title: "Bánh Ép Khô Thuận An",
+						category: "Bánh & Kẹo",
+						badge: "Top 2",
+						badgeClass: "bg-secondary text-on-secondary",
+						rating: "4.8 (118 đánh giá)",
+						sold: "Đã bán 1.180",
+						desc: "Bánh ép bột lọc ép mỏng trên khuôn gang nóng cùng thịt ba chỉ, trứng và hành lá, sấy giòn rụm giữ trọn hương vị đặc trưng vùng biển Thuận An.",
+						images: [
+							"assets/images/banh-ep-kho.png",
+							"assets/images/hop-qua-ngu-vi.jpg",
+							"assets/images/tra-sen.jpg",
+							"assets/images/hop-qua-ngu-vi.jpg",
+						],
+						options: [
+							{ label: "Gói 200g", price: "55.000đ" },
+							{ label: "Gói 400g", price: "105.000đ" },
+							{ label: "Combo 3 gói", price: "155.000đ" },
+						],
+						tabDesc: [
+							"Bánh Ép Khô Thuận An được ép thủ công trên khuôn gang truyền thống từ bột lọc tươi, thịt ba chỉ thái mỏng, trứng và hành lá thơm nồng.",
+							"Sau khi ép chín, bánh được sấy khô giòn rụm và đóng gói hút chân không tiện lợi, rất hợp làm món ăn vặt hoặc quà biếu đậm chất Huế.",
+						],
+						ingredients: [
+							"Bột lọc tinh khiết",
+							"Thịt ba chỉ heo tươi",
+							"Trứng gà ta và hành lá",
+							"Gia vị truyền thống, không chất bảo quản",
+						],
+					},
+					"keo-cau": {
+						title: "Kẹo Cau Truyền Thống",
+						category: "Bánh & Kẹo",
+						badge: "Đặc sản",
+						badgeClass: "bg-tertiary text-on-tertiary",
+						rating: "4.7 (64 đánh giá)",
+						sold: "Đã bán 520",
+						desc: "Những viên kẹo cau trắng ngần bên ngoài, vàng óng bên trong gợi nhớ ký ức tuổi thơ xứ Huế, giòn tan và ngọt dịu tự nhiên.",
+						images: [
+							"assets/images/keo-cau.jpg",
+							"assets/images/me-xung-hat-me.jpg",
+							"assets/images/hop-qua-ngu-vi.jpg",
+							"assets/images/tra-sen.jpg",
+						],
+						options: [
+							{ label: "Gói 250g", price: "38.000đ" },
+							{ label: "Hộp 500g", price: "72.000đ" },
+						],
+						tabDesc: [
+							"Kẹo Cau là thức quà dân dã gắn liền với bao thế hệ người Huế. Phần nhân vàng làm từ đường nấu khéo và nước cốt thơm dịu, bao bọc bởi lớp vỏ bột trắng giòn tan.",
+							"Thưởng thức một viên kẹo cau cùng chén trà nóng mang lại cảm giác thanh tao, bình yên.",
+						],
+						ingredients: [
+							"Đường mía tinh luyện",
+							"Bột nếp rang mịn",
+							"Nước cốt gừng nhẹ",
+							"Hương vani tự nhiên",
+						],
+					},
+					"tre-hue": {
+						title: "Tré Huế Lá Chuối Gia Truyền",
+						category: "Món mặn",
+						badge: "Đặc sản",
+						badgeClass: "bg-tertiary text-on-tertiary",
+						rating: "4.8 (96 đánh giá)",
+						sold: "Đã bán 860",
+						desc: "Tré Huế lên men tự nhiên với tai heo giòn sần sật, riềng, tỏi, thính gạo và lá ổi gói trong lá chuối tươi chuẩn vị cố đô.",
+						images: [
+							"assets/images/tre-hue.png",
+							"assets/images/nem-lui.png",
+							"assets/images/mam-ruoc-hue.png",
+							"assets/images/hop-qua-ngu-vi.jpg",
+						],
+						options: [
+							{ label: "Xâu 5 cây (500g)", price: "120.000đ" },
+							{ label: "Hộp 10 cây (1kg)", price: "230.000đ" },
+						],
+						tabDesc: [
+							"Tré Huế được làm từ thịt đầu heo, tai heo luộc chín giòn thái mỏng, trộn cùng thính gạo rang vàng, riềng sợi, tỏi ớt và mè rang.",
+							"Từng cây tré được gói chặt trong lá ổi non và lá chuối tươi, ủ lên men tự nhiên 2–3 ngày cho vị chua thanh, cay nhẹ và thơm nồng.",
+						],
+						ingredients: [
+							"Tai heo & thịt ba chỉ tuyển chọn",
+							"Thính gạo nếp rang thơm",
+							"Riềng tươi, tỏi, ớt bột Huế",
+							"Lá ổi non và lá chuối tươi",
+						],
+					},
+					"nem-lua": {
+						title: "Nem lụi Sả Tươi Huế",
+						category: "Món mặn",
+						badge: "Top 3",
+						badgeClass: "bg-secondary text-on-secondary",
+						rating: "4.9 (94 đánh giá)",
+						sold: "Đã bán 940",
+						desc: "Nem lụi quết từ thịt heo tươi ngon bọc quanh cây sả thơm nồng, đóng gói hút chân không tiện lợi kèm nước lèo đậu phộng đậm đà.",
+						images: [
+							"assets/images/nem-lui.png",
+							"assets/images/tre-hue.png",
+							"assets/images/mam-ruoc-hue.png",
+							"assets/images/hop-qua-ngu-vi.jpg",
+						],
+						options: [
+							{ label: "Khay 10 cây (500g)", price: "135.000đ" },
+							{ label: "Khay 20 cây (1kg)", price: "260.000đ" },
+						],
+						tabDesc: [
+							"Nem lụi Sả Tươi được quết nhuyễn từ thịt nạc vai và mỡ gáy tỷ lệ vàng để khi nướng trên than hồng vẫn giữ được độ mọng nước và dai ngon.",
+							"Mỗi khay đều tặng kèm gói nước lèo đậu phộng, gan heo và mè rang chuẩn vị quán Huế gia truyền.",
+						],
+						ingredients: [
+							"Thịt nạc heo tươi 100%",
+							"Củ sả tươi chọn lọc",
+							"Hành tím, tỏi, tiêu sọ",
+							"Nước mắm nhĩ truyền thống",
+						],
+					},
+					"ruoc-hue": {
+						title: "Mắm Ruốc Huế Cô Ri",
+						category: "Món mặn",
+						badge: "Top 1",
+						badgeClass: "bg-secondary text-on-secondary",
+						rating: "4.9 (210 đánh giá)",
+						sold: "Đã bán 1.420",
+						desc: "Mắm ruốc biển Thuận An ủ chượp theo bí quyết gia truyền, màu nâu hồng tự nhiên, dậy mùi thơm đặc trưng dùng kho thịt hay chấm trái cây đều ngon.",
+						images: [
+							"assets/images/mam-ruoc-hue.png",
+							"assets/images/tre-hue.png",
+							"assets/images/nem-lui.png",
+							"assets/images/hop-qua-ngu-vi.jpg",
+						],
+						options: [
+							{ label: "Hũ 300g", price: "85.000đ" },
+							{ label: "Hũ 500g", price: "135.000đ" },
+							{ label: "Cặp 2 hũ 500g", price: "260.000đ" },
+						],
+						tabDesc: [
+							"Mắm Ruốc Cô Ri sử dụng con ruốc biển tươi đánh bắt tại vùng biển Thuận An, ủ chượp với muối hạt sạch trong chum sành suốt nhiều tháng.",
+							"Chất mắm sánh mịn, không sạn, không phẩm màu, là linh hồn của tô bún bò Huế và món thịt kho sả ớt trứ danh.",
+						],
+						ingredients: [
+							"Con ruốc biển tươi Thuận An (80%)",
+							"Muối biển hạt sạch tinh khiết (20%)",
+							"Không chất bảo quản, không phẩm màu",
+						],
+					},
+					"tra-sen": {
+						title: "Trà Sen Hồ Tịnh Tâm",
+						category: "Trà & Cà phê",
+						badge: "Đặc sản",
+						badgeClass: "bg-tertiary text-on-tertiary",
+						rating: "5.0 (84 đánh giá)",
+						sold: "Đã bán 730",
+						desc: "Búp trà xanh tuyển chọn được ướp công phu trong từng bông sen trắng hồ Tịnh Tâm, mang hương thơm thanh tao và hậu vị ngọt dịu.",
+						images: [
+							"assets/images/tra-sen.jpg",
+							"assets/images/tra-cung-dinh.jpg",
+							"assets/images/tra-sen.jpg",
+							"assets/images/hop-qua-ngu-vi.jpg",
+						],
+						options: [
+							{ label: "Hộp 100g", price: "185.000đ" },
+							{ label: "Hộp thiếc 200g", price: "350.000đ" },
+							{ label: "Hộp quà 300g", price: "510.000đ" },
+						],
+						tabDesc: [
+							"Sen trắng hồ Tịnh Tâm được hái vào lúc tinh mơ khi cánh hoa còn đọng sương, tách lấy gạo sen để ướp cùng trà mạn qua nhiều lượt sấy ủ công phu.",
+							"Khi pha, nước trà có màu vàng ong trong trẻo, hương sen thoang thoảng thanh khiết giúp thư thái tinh thần.",
+						],
+						ingredients: [
+							"Búp trà xanh cổ thụ tuyển chọn",
+							"Gạo sen trắng hồ Tịnh Tâm Huế",
+							"100% thảo mộc tự nhiên",
+						],
+					},
+					"tra-cung-dinh": {
+						title: "Trà Cung Đình",
+						category: "Trà & Cà phê",
+						badge: "Đặc sản",
+						badgeClass: "bg-tertiary text-on-tertiary",
+						rating: "4.8 (77 đánh giá)",
+						sold: "Đã bán 640",
+						desc: "Sự hòa quyện của 16 loại thảo dược quý xứ Huế như atiso, cúc hoa, hoài sơn, kỷ tử giúp thanh nhiệt, an thần và ngủ ngon.",
+						images: [
+							"assets/images/tra-cung-dinh.jpg",
+							"assets/images/tra-sen.jpg",
+							"assets/images/tra-sen.jpg",
+							"assets/images/hop-qua-ngu-vi.jpg",
+						],
+						options: [
+							{ label: "Gói 250g", price: "160.000đ" },
+							{ label: "Hộp thiếc 500g", price: "295.000đ" },
+						],
+						tabDesc: [
+							"Trà Cung Đình Huế được phối trộn theo công thức dưỡng sinh truyền thống từ 16 vị thảo mộc phơi sấy tự nhiên.",
+							"Vị trà ngọt hậu từ cam thảo và táo đỏ, thơm dịu hoa cúc và hoa lài, phù hợp thưởng thức mỗi ngày cho mọi lứa tuổi.",
+						],
+						ingredients: [
+							"Atiso, cúc hoa, hoa lài",
+							"Kỷ tử, táo đỏ, hoài sơn",
+							"Cam thảo bắc, tim sen, cỏ ngọt",
+						],
+					},
+					"ca-phe": {
+						title: "Cà Phê Rang Mộc Kinh Kỳ",
+						category: "Trà & Cà phê",
+						badge: "Bán chạy",
+						badgeClass: "bg-primary-container text-on-primary-container",
+						rating: "4.8 (109 đánh giá)",
+						sold: "Đã bán 815",
+						desc: "Cà phê Arabica & Robusta rang mộc vừa độ cho hương vị đậm đà, thích hợp pha phin truyền thống hoặc pha cà phê muối chuẩn Huế.",
+						images: [
+							"assets/images/ca-phe.jpg",
+							"assets/images/tra-sen.jpg",
+							"assets/images/hop-qua-ngu-vi.jpg",
+							"assets/images/tra-cung-dinh.jpg",
+						],
+						options: [
+							{ label: "Túi 250g", price: "110.000đ" },
+							{ label: "Túi 500g", price: "210.000đ" },
+							{ label: "Hộp 500g + Phin", price: "275.000đ" },
+						],
+						tabDesc: [
+							"Hạt cà phê chín mọng được rang mộc bằng công nghệ hồi khí giữ nguyên hương sô-cô-la và caramel tự nhiên, không tẩm bơ hay hương liệu.",
+							"Đặc biệt lý tưởng để pha chế món Cà Phê Muối trứ danh xứ Huế tại nhà.",
+						],
+						ingredients: [
+							"70% hạt Robusta chín cây",
+							"30% hạt Arabica Cầu Đất",
+							"Rang mộc 100%, không phụ gia",
+						],
+					},
+					"set-ngu-vi": {
+						title: "Hộp Quà Ngũ Vị Cố Đô",
+						category: "Set quà",
+						badge: "Đặc sản",
+						badgeClass: "bg-tertiary text-on-tertiary",
+						rating: "4.9 (215 đánh giá)",
+						sold: "Đã bán 1.050",
+						desc: "Bộ quà tặng hộp gấm tím ánh vàng gồm 5 đặc sản tiêu biểu của Huế: mè xửng dẻo, trà sen, bánh ép, mắm ruốc và cà phê rang mộc.",
+						images: [
+							"assets/images/hop-qua-ngu-vi.jpg",
+							"assets/images/set-qua-tet.jpg",
+							"assets/images/hop-qua-ngu-vi.jpg",
+							"assets/images/set-qua-doanh-nghiep.jpg",
+						],
+						options: [
+							{ label: "Set Tiêu Chuẩn", price: "350.000đ" },
+							{ label: "Set Cao Cấp", price: "520.000đ" },
+						],
+						tabDesc: [
+							"Hộp Quà Ngũ Vị Cố Đô được thiết kế trang trọng với sắc tím kinh kỳ và họa tiết nhũ vàng Ngọ Môn, kèm túi xách giấy cứng cáp và thiệp chúc.",
+							"Tuyển chọn 5 hương vị đặc trưng nhất của Huế, phù hợp làm quà biếu gia đình, thầy cô và đối tác.",
+						],
+						ingredients: [
+							"Mè Xửng Dẻo Thiên Hương 250g",
+							"Trà Sen Hồ Tịnh Tâm 100g",
+							"Bánh Ép Khô Thuận An 200g",
+							"Mắm Ruốc Cô Ri 300g & Cà Phê 250g",
+						],
+					},
+					"set-hoang-gia": {
+						title: "Set Quà Tết Hoàng Gia",
+						category: "Set quà",
+						badge: "Đặc sản",
+						badgeClass: "bg-tertiary text-on-tertiary",
+						rating: "5.0 (68 đánh giá)",
+						sold: "Đã bán 490",
+						desc: "Hộp quà phiên bản giới hạn bọc gấm cao cấp, kết hợp trà sen Tịnh Tâm, trà cung đình, mè xửng thượng hạng và mứt gừng Huế.",
+						images: [
+							"assets/images/set-qua-tet.jpg",
+							"assets/images/hop-qua-ngu-vi.jpg",
+							"assets/images/set-qua-doanh-nghiep.jpg",
+							"assets/images/hop-qua-ngu-vi.jpg",
+						],
+						options: [
+							{ label: "Hộp Hoàng Gia Tiêu Chuẩn", price: "520.000đ" },
+							{ label: "Hộp Hoàng Gia VIP", price: "780.000đ" },
+						],
+						tabDesc: [
+							"Set Quà Tết Hoàng Gia mang đậm phong thái cung đình Huế với hộp gỗ bọc gấm tím, khóa đồng tinh xảo và thiệp chúc Tết viết tay.",
+							"Món quà sang trọng gửi gắm lời chúc an khang, thịnh vượng đầu xuân.",
+						],
+						ingredients: [
+							"Trà Sen Hồ Tịnh Tâm 200g",
+							"Trà Cung Đình Hoàng Phủ 250g",
+							"Mè Xửng Thượng Hạng 500g",
+							"Mứt Gừng Kim Long & Hạt Sen Sấy",
+						],
+					},
+					"set-doanh-nghiep": {
+						title: "Set Quà Doanh Nghiệp",
+						category: "Set quà",
+						badge: "Đặc sản",
+						badgeClass: "bg-tertiary text-on-tertiary",
+						rating: "4.9 (53 đánh giá)",
+						sold: "Đã bán 380",
+						desc: "Giải pháp quà tặng tri ân khách hàng và đối tác doanh nghiệp, hỗ trợ in logo thương hiệu và tùy biến thành phần theo ngân sách.",
+						images: [
+							"assets/images/set-qua-doanh-nghiep.jpg",
+							"assets/images/set-qua-tet.jpg",
+							"assets/images/hop-qua-ngu-vi.jpg",
+							"assets/images/hop-qua-ngu-vi.jpg",
+						],
+						options: [
+							{ label: "Hộp 6 món (680k)", price: "680.000đ" },
+							{ label: "Hộp 8 món (950k)", price: "950.000đ" },
+						],
+						tabDesc: [
+							"Set Quà Doanh Nghiệp được đóng gói đồng bộ số lượng lớn với chứng nhận vệ sinh an toàn thực phẩm đầy đủ và hóa đơn VAT.",
+							"Hỗ trợ thiết kế thiệp cảm ơn riêng và giao hàng tận nơi trên toàn quốc.",
+						],
+						ingredients: [
+							"Trà Sen & Trà Cung Đình",
+							"Mè Xửng Dẻo & Kẹo Cau",
+							"Cà Phê Rang Mộc Kinh Kỳ",
+							"Bánh Ép Thuận An & Thiệp Doanh Nghiệp",
+						],
+					},
+				};
+
+				var params = new URLSearchParams(window.location.search);
+				var requestedId = params.get("product");
+				var activeProduct = requestedId && products[requestedId] ? products[requestedId] : null;
+
+				// Gallery thumbnails helper
+				var mainImg = document.getElementById("main-product-image");
+				function bindThumbEvents() {
+					var thumbs = document.querySelectorAll(".thumb-btn");
+					thumbs.forEach(function (btn) {
+						btn.addEventListener("click", function () {
+							var src = btn.getAttribute("data-thumb-src");
+							if (mainImg && src) mainImg.src = src;
+							thumbs.forEach(function (t) {
+								t.classList.remove("border-2", "border-primary");
+								t.classList.add("border", "border-outline-variant");
+							});
+							btn.classList.remove("border", "border-outline-variant");
+							btn.classList.add("border-2", "border-primary");
+						});
+					});
+				}
+
+				// Weight chips helper
+				var priceEl = document.getElementById("product-price");
+				function bindChipEvents() {
+					var chips = document.querySelectorAll(".weight-chip");
+					chips.forEach(function (chip) {
+						chip.addEventListener("click", function () {
+							var newPrice = chip.getAttribute("data-weight-price");
+							if (priceEl && newPrice) priceEl.textContent = newPrice;
+							chips.forEach(function (c) {
+								c.classList.remove(
+									"border-2",
+									"border-primary",
+									"bg-primary-container",
+									"text-on-primary-container",
+								);
+								c.classList.add(
+									"border",
+									"border-outline-variant",
+									"bg-surface-container-lowest",
+									"text-on-surface",
+								);
+							});
+							chip.classList.remove(
+								"border",
+								"border-outline-variant",
+								"bg-surface-container-lowest",
+								"text-on-surface",
+							);
+							chip.classList.add(
+								"border-2",
+								"border-primary",
+								"bg-primary-container",
+								"text-on-primary-container",
+							);
+						});
+					});
+				}
+
+				if (activeProduct) {
+					document.title = activeProduct.title + " — Hương Huế";
+					var bcCat = document.getElementById("breadcrumb-category");
+					var bcProd = document.getElementById("breadcrumb-product");
+					if (bcCat) bcCat.textContent = activeProduct.category;
+					if (bcProd) bcProd.textContent = activeProduct.title;
+
+					if (mainImg) {
+						mainImg.src = activeProduct.images[0];
+						mainImg.alt = activeProduct.title;
+					}
+
+					var thumbBtns = document.querySelectorAll("#product-thumbs .thumb-btn");
+					thumbBtns.forEach(function (btn, idx) {
+						var imgSrc = activeProduct.images[idx] || activeProduct.images[0];
+						btn.setAttribute("data-thumb-src", imgSrc);
+						var thumbImg = btn.querySelector("img");
+						if (thumbImg) {
+							thumbImg.src = imgSrc;
+							thumbImg.alt = activeProduct.title + " - ảnh " + (idx + 1);
+						}
+					});
+
+					var badgeEl = document.getElementById("product-badge");
+					if (badgeEl) {
+						badgeEl.className =
+							"inline-flex items-center px-3 py-1 rounded-full font-body text-label-sm " +
+							activeProduct.badgeClass;
+						var badgeSpan = badgeEl.querySelector("span");
+						if (badgeSpan) badgeSpan.textContent = activeProduct.badge;
+					}
+
+					var titleEl = document.getElementById("product-title");
+					var ratingEl = document.getElementById("product-rating");
+					var soldEl = document.getElementById("product-sold");
+					var descEl = document.getElementById("product-desc");
+					if (titleEl) titleEl.textContent = activeProduct.title;
+					if (ratingEl) ratingEl.textContent = activeProduct.rating;
+					if (soldEl) soldEl.textContent = activeProduct.sold;
+					if (descEl) descEl.textContent = activeProduct.desc;
+
+					if (priceEl && activeProduct.options.length) {
+						priceEl.textContent = activeProduct.options[0].price;
+					}
+
+					var chipsContainer = document.getElementById("weight-chips-container");
+					if (chipsContainer) {
+						chipsContainer.innerHTML = "";
+						activeProduct.options.forEach(function (opt, idx) {
+							var btn = document.createElement("button");
+							btn.type = "button";
+							btn.setAttribute("data-weight-price", opt.price);
+							btn.setAttribute("data-design-text-token", "label-lg");
+							btn.textContent = opt.label;
+							btn.className =
+								idx === 0
+									? "weight-chip px-gutter-md py-2 rounded border-2 border-primary bg-primary-container text-on-primary-container font-body text-label-lg"
+									: "weight-chip px-gutter-md py-2 rounded border border-outline-variant bg-surface-container-lowest text-on-surface font-body text-label-lg hover:border-primary";
+							chipsContainer.appendChild(btn);
+						});
+					}
+
+					var tabMoTa = document.getElementById("tab-mo-ta");
+					if (tabMoTa) {
+						var pEls = tabMoTa.querySelectorAll(":scope > p");
+						if (pEls[0] && activeProduct.tabDesc[0]) pEls[0].textContent = activeProduct.tabDesc[0];
+						if (pEls[1] && activeProduct.tabDesc[1]) pEls[1].textContent = activeProduct.tabDesc[1];
+						var ulEl = tabMoTa.querySelector("ul");
+						if (ulEl && activeProduct.ingredients) {
+							ulEl.innerHTML = "";
+							activeProduct.ingredients.forEach(function (item) {
+								var li = document.createElement("li");
+								li.setAttribute("data-design-text-token", "body-md");
+								li.textContent = item;
+								ulEl.appendChild(li);
+							});
+						}
+					}
+				}
+
+				bindThumbEvents();
+				bindChipEvents();
+
+				// Quantity stepper
+				var qty = 1;
+				var qtyEl = document.getElementById("qty-value");
+				var minus = document.getElementById("qty-minus");
+				var plus = document.getElementById("qty-plus");
+				if (minus && plus && qtyEl) {
+					minus.addEventListener("click", function () {
+						if (qty > 1) {
+							qty -= 1;
+							qtyEl.textContent = String(qty);
+						}
+					});
+					plus.addEventListener("click", function () {
+						qty += 1;
+						qtyEl.textContent = String(qty);
+					});
+				}
+
+				// Tabs
+				var tabBtns = document.querySelectorAll(".tab-btn");
+				var tabPanels = document.querySelectorAll('[role="tabpanel"]');
+				tabBtns.forEach(function (btn) {
+					btn.addEventListener("click", function () {
+						var targetId = btn.getAttribute("data-tab-target");
+						tabBtns.forEach(function (b) {
+							b.setAttribute("aria-selected", "false");
+							b.classList.remove("text-primary", "border-b-2", "border-secondary");
+							b.classList.add("text-on-surface-variant");
+						});
+						btn.setAttribute("aria-selected", "true");
+						btn.classList.remove("text-on-surface-variant");
+						btn.classList.add("text-primary", "border-b-2", "border-secondary");
+						tabPanels.forEach(function (p) {
+							if (p.id === targetId) p.classList.remove("hidden");
+							else p.classList.add("hidden");
+						});
+					});
+				});
+
+				// Cart counter
+				var badge = document.getElementById("cart-count-badge");
+				var count = 2;
+				document.querySelectorAll("[data-add-cart]").forEach(function (btn) {
+					btn.addEventListener("click", function (e) {
+						e.stopPropagation();
+						count += btn.closest("[data-product-id]") ? 1 : qty;
+						if (badge) {
+							var span = badge.querySelector("span");
+							if (span) span.textContent = String(count);
+						}
+					});
+				});
+
+				// Related products click -> switch to corresponding product detail
+				document.querySelectorAll("[data-product-id]").forEach(function (card) {
+					card.addEventListener("click", function (e) {
+						if (e.target.closest("[data-add-cart]")) return;
+						var pid = card.getAttribute("data-product-id");
+						if (pid) {
+							window.location.href = "?product=" + encodeURIComponent(pid);
+						}
+					});
+				});
+			})();
+		</script>
+		<div
+			id="cart-toast"
+			role="status"
+			aria-live="polite"
+			class="hidden fixed bottom-24 lg:bottom-8 left-1/2 -translate-x-1/2 z-50 max-w-[90vw] px-gutter-lg py-3 rounded bg-primary text-on-primary font-body text-label-lg shadow-lg text-center"
+		></div>
+		<script>
+			(function () {
+				var toast = document.getElementById("cart-toast");
+				var timer = null;
+				function showToast(message) {
+					if (!toast) return;
+					toast.textContent = message;
+					toast.classList.remove("hidden");
+					if (timer) window.clearTimeout(timer);
+					timer = window.setTimeout(function () {
+						toast.classList.add("hidden");
+					}, 2600);
+				}
+
+				Array.prototype.forEach.call(
+					document.querySelectorAll("[data-add-cart]"),
+					function (btn) {
+						btn.addEventListener("click", function () {
+							var card = btn.closest("[data-product-id]");
+							var qty = 1;
+							if (!card) {
+								var qtyEl = document.getElementById("qty-value");
+								qty = qtyEl ? Number(qtyEl.textContent) || 1 : 1;
+							}
+							var titleEl = card
+								? card.querySelector("h3")
+								: document.getElementById("product-title");
+							var title = titleEl ? titleEl.textContent.trim() : "sản phẩm";
+							showToast("Đã thêm " + qty + ' “' + title + '” vào giỏ hàng.');
+						});
+					},
+				);
+
+				Array.prototype.forEach.call(
+					document.querySelectorAll("[data-buy-now]"),
+					function (btn) {
+						btn.addEventListener("click", function () {
+							var mainAdd = document.querySelector("[data-add-cart]");
+							if (mainAdd) mainAdd.click();
+							var qtyEl = document.getElementById("qty-value");
+							var qty = qtyEl ? Number(qtyEl.textContent) || 1 : 1;
+							showToast(
+								"Đã chọn mua ngay " +
+									qty +
+									" sản phẩm. Đang chuyển đến thanh toán...",
+							);
+						});
+					},
+				);
+			})();
+		</script>
+	</body>
+</html>

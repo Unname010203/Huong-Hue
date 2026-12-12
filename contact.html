@@ -1,0 +1,1525 @@
+<!doctype html>
+<html lang="vi" class="scroll-smooth">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Liên hệ &amp; Đặt quà theo yêu cầu — Hương Huế</title>
+		<link rel="icon" href="assets/images/logo.svg" sizes="any" type="image/svg+xml" />
+
+		<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries">
+			if (new URLSearchParams(window.location.search).get('tab') === 'gift') { activateTab(true); }
+		</script>
+		<script id="tailwind-config">
+			/** @type {import('tailwindcss').Config} */
+			globalThis.tailwind = globalThis.tailwind || {};
+			globalThis.tailwind.config = {
+				darkMode: "class",
+				theme: {
+					extend: {
+						colors: {
+							"imperial-purple": "#6B2D5C",
+							"imperial-gold": "#D4A017",
+							"brick-red": "#B5442E",
+							"cream-bg": "#FBF6EC",
+							"ink-text": "#2E2327",
+							primary: "#6B2D5C",
+							"on-primary": "#FFFFFF",
+							"primary-container": "#FFECF5",
+							"on-primary-container": "#3A0130",
+							secondary: "#D4A017",
+							"on-secondary": "#261A00",
+							"secondary-container": "#FFEFD5",
+							"on-secondary-container": "#402D00",
+							tertiary: "#B5442E",
+							"on-tertiary": "#FFFFFF",
+							"tertiary-container": "#FFEDE9",
+							"on-tertiary-container": "#650B00",
+							surface: "#FBF6EC",
+							"on-surface": "#2E2327",
+							"surface-container-lowest": "#FFFFFF",
+							"surface-container-low": "#F5F0E6",
+							"surface-container": "#E7E2D8",
+							"on-surface-variant": "#50434B",
+							outline: "#82737B",
+							"outline-variant": "#E7E2D8",
+							error: "#BA1A1A",
+							"on-error": "#FFFFFF",
+						},
+						borderRadius: {
+							sm: "4px",
+							DEFAULT: "8px",
+							md: "12px",
+							lg: "16px",
+							xl: "24px",
+							full: "9999px",
+						},
+						spacing: {
+							"gutter-xs": "4px",
+							"gutter-sm": "8px",
+							"gutter-md": "16px",
+							"gutter-lg": "24px",
+							"gutter-xl": "32px",
+							section: "48px",
+							"section-lg": "64px",
+							"page-margin": "24px",
+						},
+						fontFamily: {
+							display: ['"Playfair Display"', "sans-serif"],
+							headline: ['"Playfair Display"', "sans-serif"],
+							title: ['"Nunito"', "sans-serif"],
+							body: ['"Nunito"', "sans-serif"],
+							label: ['"Nunito"', "sans-serif"],
+						},
+						fontSize: {
+							"display-lg": ["48px", { lineHeight: "56px", letterSpacing: "-0.5px", fontWeight: "700" }],
+							"display-lg-mobile": [
+								"32px",
+								{ lineHeight: "40px", letterSpacing: "-0.25px", fontWeight: "700" },
+							],
+							"headline-lg": [
+								"34px",
+								{ lineHeight: "42px", letterSpacing: "-0.25px", fontWeight: "700" },
+							],
+							"headline-lg-mobile": [
+								"26px",
+								{ lineHeight: "34px", letterSpacing: "-0.15px", fontWeight: "700" },
+							],
+							"headline-md": ["24px", { lineHeight: "32px", letterSpacing: "0px", fontWeight: "600" }],
+							"title-lg": ["20px", { lineHeight: "28px", letterSpacing: "0px", fontWeight: "600" }],
+							"title-md": ["16px", { lineHeight: "24px", letterSpacing: "0px", fontWeight: "700" }],
+							"body-lg": ["16px", { lineHeight: "26px", letterSpacing: "0px", fontWeight: "400" }],
+							"body-md": ["14px", { lineHeight: "22px", letterSpacing: "0px", fontWeight: "400" }],
+							"label-lg": ["14px", { lineHeight: "20px", letterSpacing: "0.25px", fontWeight: "700" }],
+							"label-sm": ["12px", { lineHeight: "16px", letterSpacing: "0.3px", fontWeight: "700" }],
+						},
+						transitionDuration: {
+							"state-change": "150ms",
+							"card-hover": "200ms",
+						},
+						transitionDelay: {
+							"state-change": "0ms",
+							"card-hover": "0ms",
+						},
+						transitionTimingFunction: {
+							"state-change": "ease-out",
+							"card-hover": "cubic-bezier(0.2, 0, 0, 1)",
+						},
+					},
+				},
+			};
+			if (typeof module !== "undefined") module.exports = globalThis.tailwind.config;
+		</script>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap"
+			rel="stylesheet"
+		/>
+		<link
+			href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+			rel="stylesheet"
+		/>
+		<style>
+			.material-symbols-outlined,
+			.material-symbols-rounded,
+			.material-symbols-sharp,
+			.material-icons {
+				display: inline-block;
+				width: 1em;
+				height: 1em;
+				line-height: 1 !important;
+				box-sizing: content-box;
+				overflow: hidden;
+				white-space: nowrap;
+				direction: ltr;
+				vertical-align: middle;
+			}
+		</style>
+	</head>
+	<body class="bg-surface text-on-surface font-body antialiased">
+		<div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+			<!-- 1. Shared Sticky Header -->
+			<header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+				<div
+					class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl h-20 flex items-center justify-between gap-gutter-md"
+				>
+					<a
+						href="index.html"
+						class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded"
+					>
+						<svg
+							width="44"
+							height="44"
+							viewBox="0 0 48 48"
+							fill="none"
+							xmlns="http://www.w3.org/2000/svg"
+							aria-hidden="true"
+							class="shrink-0"
+						>
+							<circle cx="24" cy="24" r="22" fill="#6B2D5C" stroke="#D4A017" stroke-width="2"></circle>
+							<path
+								d="M11 24C15 21 19 17 24 14C29 17 33 21 37 24"
+								stroke="#D4A017"
+								stroke-width="2"
+								stroke-linecap="round"
+								stroke-linejoin="round"
+							></path>
+							<path d="M15 24H33V27H15V24Z" fill="#D4A017"></path>
+							<path
+								d="M19 17.5C21 16 27 16 29 17.5"
+								stroke="#FBF6EC"
+								stroke-width="1.5"
+								stroke-linecap="round"
+							></path>
+							<path
+								d="M12 31.5C15.5 29.5 19.5 33.5 24 31.5C28.5 29.5 32.5 33.5 36 31.5"
+								stroke="#FBF6EC"
+								stroke-width="1.75"
+								stroke-linecap="round"
+							></path>
+							<path
+								d="M14 36C17.5 34.2 21 37.5 24 36C27 34.5 30.5 37.5 34 36"
+								stroke="#D4A017"
+								stroke-width="1.5"
+								stroke-linecap="round"
+							></path>
+						</svg>
+						<div class="flex flex-col">
+							<span
+								class="font-headline text-title-lg text-primary leading-none"
+								data-design-text-token="title-lg"
+								>Hương Huế</span
+							>
+							<span
+								class="font-body text-label-sm text-tertiary tracking-widest uppercase mt-0.5"
+								data-design-text-token="label-sm"
+								>ĐẶC SẢN CỐ ĐÔ</span
+							>
+						</div>
+					</a>
+
+					<!-- Desktop Navigation (Active: Liên hệ) -->
+					<nav aria-label="Điều hướng chính" class="hidden lg:flex items-center gap-gutter-lg">
+						<a
+							href="index.html"
+							class="font-body text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change whitespace-nowrap"
+							data-design-text-token="label-lg"
+							>Trang chủ</a
+						>
+						<a
+							href="products.html"
+							class="font-body text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change whitespace-nowrap"
+							data-design-text-token="label-lg"
+							>Sản phẩm</a
+						>
+						<a
+							href="gift-sets.html"
+							class="font-body text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change whitespace-nowrap"
+							data-design-text-token="label-lg"
+							>Set quà</a
+						>
+						<a
+							href="stories.html"
+							class="font-body text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change whitespace-nowrap"
+							data-design-text-token="label-lg"
+							>Câu chuyện Huế</a
+						>
+						<a
+							href="contact.html"
+							class="font-body text-label-lg text-primary border-b-2 border-secondary pb-1 whitespace-nowrap"
+							data-design-text-token="label-lg"
+							>Liên hệ</a
+						>
+					</nav>
+
+					<div class="flex items-center gap-gutter-sm">
+						<label
+							data-component-id="input-field-icon"
+							data-component-type="input-field"
+							data-component-variant="with-icon"
+							class="relative hidden md:flex items-center w-56 xl:w-64"
+						>
+							<span class="sr-only">Tìm kiếm đặc sản</span>
+							<span
+								class="material-symbols-outlined absolute left-3 text-on-surface-variant text-title-lg pointer-events-none"
+								aria-hidden="true"
+								>search</span
+							>
+							<input
+								type="search"
+								placeholder="Tìm mè xửng, trà sen..."
+								class="w-full rounded-full border border-outline-variant bg-surface-container-low pl-10 pr-gutter-md py-2 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:bg-surface-container-lowest focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none"
+							/>
+						</label>
+
+						<button
+							data-component-id="button-icon"
+							data-component-type="button"
+							data-component-variant="icon"
+							type="button"
+							aria-label="Giỏ hàng"
+							class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant transition-colors duration-state-change ease-state-change hover:bg-primary-container hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary shrink-0"
+						>
+							<span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+							<span
+								data-component-id="badge-numeric"
+								data-component-type="badge"
+								data-component-variant="numeric"
+								role="status"
+								aria-hidden="true"
+								class="absolute -top-1 -right-1 inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-tertiary text-on-tertiary font-body text-label-sm tabular-nums"
+							>
+								<span data-design-text-token="label-sm" class="text-label-sm">2</span>
+							</span>
+						</button>
+
+						<div class="hidden sm:flex items-center gap-gutter-xs">
+							<a
+								href="auth.html"
+								data-component-id="button-secondary"
+								data-component-type="button"
+								data-component-variant="secondary"
+								class="inline-flex items-center justify-center px-gutter-md py-2 rounded bg-surface-container-lowest text-primary border border-secondary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-secondary-container whitespace-nowrap"
+							>
+								<span data-design-text-token="label-lg">Đăng nhập</span>
+							</a>
+							<a
+								href="auth.html?tab=register"
+								data-component-id="button-primary"
+								data-component-type="button"
+								data-component-variant="primary"
+								class="inline-flex items-center justify-center px-gutter-md py-2 rounded bg-primary text-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:opacity-90 whitespace-nowrap"
+							>
+								<span data-design-text-token="label-lg">Đăng ký</span>
+							</a>
+						</div>
+
+						<button
+							id="mobile-menu-btn"
+							type="button"
+							aria-label="Mở menu điều hướng"
+							aria-expanded="false"
+							aria-controls="mobile-nav-drawer"
+							class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant"
+						>
+							<span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+						</button>
+					</div>
+				</div>
+
+				<div
+					id="mobile-nav-drawer"
+					class="hidden lg:hidden border-t border-outline-variant bg-surface-container-lowest px-gutter-md py-gutter-md"
+				>
+					<div class="flex flex-col gap-gutter-sm">
+						<a
+							href="index.html"
+							class="py-2 font-body text-label-lg text-on-surface"
+							data-design-text-token="label-lg"
+							>Trang chủ</a
+						>
+						<a
+							href="products.html"
+							class="py-2 font-body text-label-lg text-on-surface"
+							data-design-text-token="label-lg"
+							>Sản phẩm</a
+						>
+						<a
+							href="gift-sets.html"
+							class="py-2 font-body text-label-lg text-on-surface"
+							data-design-text-token="label-lg"
+							>Set quà</a
+						>
+						<a
+							href="stories.html"
+							class="py-2 font-body text-label-lg text-on-surface"
+							data-design-text-token="label-lg"
+							>Câu chuyện Huế</a
+						>
+						<a
+							href="contact.html"
+							class="py-2 font-body text-label-lg text-primary"
+							data-design-text-token="label-lg"
+							>Liên hệ</a
+						>
+					</div>
+				</div>
+			</header>
+
+			<main class="flex-1">
+				<!-- 2. Page Header -->
+				<section class="bg-surface-container-low border-b border-outline-variant">
+					<div
+						class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-section flex flex-col items-center text-center gap-gutter-sm"
+					>
+						<div class="flex items-center gap-gutter-sm">
+							<span class="h-px w-10 bg-secondary"></span>
+							<span
+								class="font-body text-label-sm text-tertiary uppercase tracking-widest"
+								data-design-text-token="label-sm"
+								>Kết nối cùng Cố Đô</span
+							>
+							<span class="h-px w-10 bg-secondary"></span>
+						</div>
+						<h1
+							class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary text-balance"
+							data-design-text-token="headline-lg"
+						>
+							Liên hệ &amp; Đặt quà theo yêu cầu
+						</h1>
+						<p
+							class="font-body text-body-lg text-on-surface-variant text-pretty max-w-2xl"
+							data-design-text-token="body-lg"
+						>
+							Đội ngũ Hương Huế luôn sẵn sàng tư vấn chọn đặc sản chuẩn vị, thiết kế set quà biếu trang
+							nhã và hỗ trợ đơn hàng doanh nghiệp trên toàn quốc.
+						</p>
+					</div>
+				</section>
+
+				<!-- 3. Two-Column Contact Info & Tabbed Form -->
+				<section class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-section">
+					<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+						<!-- Left Column: Contact Info Cards + Embedded Map Placeholder -->
+						<div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+							<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-gutter-md">
+								<!-- Address Card -->
+								<article
+									class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-md flex items-start gap-gutter-md shadow-sm"
+								>
+									<div
+										class="w-11 h-11 rounded-full bg-primary-container text-primary flex items-center justify-center shrink-0"
+									>
+										<span class="material-symbols-outlined" aria-hidden="true">location_on</span>
+									</div>
+									<div class="flex flex-col gap-gutter-xs">
+										<h2
+											class="font-headline text-title-lg text-on-surface"
+											data-design-text-token="title-lg"
+										>
+											Cửa hàng chính tại Huế
+										</h2>
+										<p
+											class="font-body text-body-md text-on-surface-variant"
+											data-design-text-token="body-md"
+										>
+											28 Lê Lợi, Phường Phú Hội, TP. Huế
+										</p>
+									</div>
+								</article>
+
+								<!-- Phone Card -->
+								<article
+									class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-md flex items-start gap-gutter-md shadow-sm"
+								>
+									<div
+										class="w-11 h-11 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0"
+									>
+										<span class="material-symbols-outlined" aria-hidden="true">call</span>
+									</div>
+									<div class="flex flex-col gap-gutter-xs">
+										<h2
+											class="font-headline text-title-lg text-on-surface"
+											data-design-text-token="title-lg"
+										>
+											Hotline tư vấn
+										</h2>
+										<p
+											class="font-body text-body-md text-on-surface-variant tabular-nums"
+											data-design-text-token="body-md"
+										>
+											0234 3826 999
+										</p>
+									</div>
+								</article>
+
+								<!-- Email Card -->
+								<article
+									class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-md flex items-start gap-gutter-md shadow-sm"
+								>
+									<div
+										class="w-11 h-11 rounded-full bg-tertiary-container text-tertiary flex items-center justify-center shrink-0"
+									>
+										<span class="material-symbols-outlined" aria-hidden="true">mail</span>
+									</div>
+									<div class="flex flex-col gap-gutter-xs">
+										<h2
+											class="font-headline text-title-lg text-on-surface"
+											data-design-text-token="title-lg"
+										>
+											Email hỗ trợ
+										</h2>
+										<p
+											class="font-body text-body-md text-on-surface-variant"
+											data-design-text-token="body-md"
+										>
+											chao@huonghue.vn
+										</p>
+									</div>
+								</article>
+
+								<!-- Opening Hours Card -->
+								<article
+									class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-md flex items-start gap-gutter-md shadow-sm"
+								>
+									<div
+										class="w-11 h-11 rounded-full bg-primary-container text-primary flex items-center justify-center shrink-0"
+									>
+										<span class="material-symbols-outlined" aria-hidden="true">schedule</span>
+									</div>
+									<div class="flex flex-col gap-gutter-xs">
+										<h2
+											class="font-headline text-title-lg text-on-surface"
+											data-design-text-token="title-lg"
+										>
+											Giờ mở cửa
+										</h2>
+										<p
+											class="font-body text-body-md text-on-surface-variant tabular-nums"
+											data-design-text-token="body-md"
+										>
+											08:00 – 21:00 hằng ngày
+										</p>
+									</div>
+								</article>
+							</div>
+
+							<!-- Social Buttons -->
+							<div
+								class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-md flex flex-col gap-gutter-sm shadow-sm"
+							>
+								<span class="font-body text-label-lg text-on-surface" data-design-text-token="label-lg"
+									>Kết nối nhanh qua mạng xã hội</span
+								>
+								<div class="flex flex-wrap items-center gap-gutter-sm">
+									<a
+										href="#facebook"
+										class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded bg-surface-container-low text-primary border border-outline-variant font-body text-label-lg hover:bg-primary-container transition-colors duration-state-change"
+										data-design-text-token="label-lg"
+									>
+										<span class="material-symbols-outlined text-title-md" aria-hidden="true"
+											>public</span
+										>
+										<span>Facebook</span>
+									</a>
+									<a
+										href="#instagram"
+										class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded bg-surface-container-low text-primary border border-outline-variant font-body text-label-lg hover:bg-primary-container transition-colors duration-state-change"
+										data-design-text-token="label-lg"
+									>
+										<span class="material-symbols-outlined text-title-md" aria-hidden="true"
+											>photo_camera</span
+										>
+										<span>Instagram</span>
+									</a>
+									<a
+										href="#zalo"
+										class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded bg-surface-container-low text-primary border border-outline-variant font-body text-label-lg hover:bg-primary-container transition-colors duration-state-change"
+										data-design-text-token="label-lg"
+									>
+										<span class="material-symbols-outlined text-title-md" aria-hidden="true"
+											>chat</span
+										>
+										<span>Zalo</span>
+									</a>
+								</div>
+							</div>
+
+							<!-- Embedded Map Placeholder of Hue City -->
+							<div
+								class="bg-surface-container-lowest rounded-md border border-outline-variant overflow-hidden shadow-sm"
+							>
+								<div class="relative h-64 bg-surface-container-low overflow-hidden">
+									<svg viewBox="0 0 480 260" class="w-full h-full object-cover" aria-hidden="true">
+										<!-- Background Cream & Soft Grid -->
+										<rect width="480" height="260" fill="#F5F0E6"></rect>
+										<!-- City Blocks -->
+										<path
+											d="M0 70 H480 M0 155 H480 M0 215 H480 M90 0 V260 M210 0 V260 M340 0 V260"
+											stroke="#E7E2D8"
+											stroke-width="2"
+										></path>
+										<!-- Perfume River (Sông Hương) -->
+										<path
+											d="M-10 85 C100 60, 180 120, 290 95 C380 75, 430 95, 490 80"
+											fill="none"
+											stroke="#6B2D5C"
+											stroke-opacity="0.18"
+											stroke-width="28"
+											stroke-linecap="round"
+										></path>
+										<path
+											d="M-10 85 C100 60, 180 120, 290 95 C380 75, 430 95, 490 80"
+											fill="none"
+											stroke="#6B2D5C"
+											stroke-opacity="0.35"
+											stroke-width="2"
+											stroke-dasharray="6 4"
+										></path>
+										<!-- Cầu Trường Tiền -->
+										<line
+											x1="210"
+											y1="68"
+											x2="210"
+											y2="124"
+											stroke="#D4A017"
+											stroke-width="5"
+											stroke-linecap="round"
+										></line>
+										<!-- Đường Lê Lợi -->
+										<path
+											d="M120 150 L380 132"
+											stroke="#D4A017"
+											stroke-width="4"
+											stroke-linecap="round"
+										></path>
+									</svg>
+
+									<!-- River & Street Labels -->
+									<div
+										class="absolute top-16 left-6 bg-surface-container-lowest/90 px-2.5 py-1 rounded-full border border-outline-variant"
+									>
+										<span
+											class="font-body text-label-sm text-primary"
+											data-design-text-token="label-sm"
+											>Sông Hương · Cầu Trường Tiền</span
+										>
+									</div>
+
+									<!-- Location Pin Overlay -->
+									<div class="absolute inset-0 flex items-center justify-center pt-10">
+										<div class="flex flex-col items-center gap-gutter-xs">
+											<div
+												class="w-11 h-11 rounded-full bg-primary text-on-primary border-2 border-secondary flex items-center justify-center shadow-md"
+											>
+												<span class="material-symbols-outlined" aria-hidden="true"
+													>storefront</span
+												>
+											</div>
+											<div
+												class="bg-surface-container-lowest px-gutter-md py-1.5 rounded-md border border-secondary shadow-sm text-center"
+											>
+												<span
+													class="font-headline text-title-md text-primary block"
+													data-design-text-token="title-md"
+													>Hương Huế — 28 Lê Lợi</span
+												>
+												<span
+													class="font-body text-label-sm text-on-surface-variant"
+													data-design-text-token="label-sm"
+													>Phường Phú Hội, TP. Huế</span
+												>
+											</div>
+										</div>
+									</div>
+								</div>
+								<div
+									class="px-gutter-md py-gutter-sm bg-surface-container-lowest border-t border-outline-variant flex items-center justify-between"
+								>
+									<span
+										class="font-body text-body-md text-on-surface-variant"
+										data-design-text-token="body-md"
+										>Cách cầu Trường Tiền 300m</span
+									>
+									<a
+										href="https://www.google.com/maps/search/?api=1&amp;query=28%20L%C3%AA%20L%E1%BB%A3i%2C%20Ph%C3%BA%20H%E1%BB%99i%2C%20Hu%E1%BA%BF"
+										target="_blank"
+										rel="noopener"
+										class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-primary hover:underline"
+										data-design-text-token="label-lg"
+									>
+										<span class="material-symbols-outlined text-title-md" aria-hidden="true"
+											>map</span
+										>
+										<span>Xem chỉ đường</span>
+									</a>
+								</div>
+							</div>
+						</div>
+
+						<!-- Right Column: Tabbed Form Card -->
+						<div class="lg:col-span-7">
+							<div
+								class="bg-surface-container-lowest rounded-md border border-outline-variant p-gutter-lg lg:p-gutter-xl shadow-sm"
+							>
+								<!-- Tab Switcher -->
+								<div
+									role="tablist"
+									aria-label="Chọn hình thức liên hệ"
+									class="grid grid-cols-2 gap-gutter-xs p-1 rounded-md bg-surface-container-low border border-outline-variant mb-gutter-lg"
+								>
+									<button
+										id="tab-btn-contact"
+										type="button"
+										role="tab"
+										aria-selected="true"
+										aria-controls="panel-contact"
+										class="px-gutter-md py-2.5 rounded bg-primary text-on-primary font-body text-label-lg transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary"
+										data-design-text-token="label-lg"
+									>
+										Liên hệ
+									</button>
+									<button
+										id="tab-btn-gift"
+										type="button"
+										role="tab"
+										aria-selected="false"
+										aria-controls="panel-gift"
+										class="px-gutter-md py-2.5 rounded text-on-surface-variant hover:text-primary font-body text-label-lg transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+										data-design-text-token="label-lg"
+									>
+										Đặt set quà theo yêu cầu
+									</button>
+								</div>
+
+								<!-- Tab Panel 1: Liên hệ -->
+								<form
+									id="panel-contact"
+									role="tabpanel"
+									aria-labelledby="tab-btn-contact"
+									class="flex flex-col gap-gutter-md"
+								>
+									<div
+										class="flex flex-col gap-gutter-xs pb-gutter-xs border-b border-outline-variant"
+									>
+										<h2
+											class="font-headline text-headline-md text-primary"
+											data-design-text-token="headline-md"
+										>
+											Gửi lời nhắn cho Hương Huế
+										</h2>
+										<p
+											class="font-body text-body-md text-on-surface-variant"
+											data-design-text-token="body-md"
+										>
+											Chúng tôi phản hồi mọi thắc mắc về đơn hàng và sản phẩm trong vòng 2 giờ làm
+											việc.
+										</p>
+									</div>
+
+									<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+										<label class="flex flex-col gap-gutter-xs">
+											<span
+												class="font-body text-label-lg text-on-surface"
+												data-design-text-token="label-lg"
+												>Họ và tên</span
+											>
+											<input
+												type="text"
+												required
+												placeholder="Nguyễn Minh Anh"
+												class="w-full rounded border border-outline-variant bg-surface-container-lowest px-gutter-md py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none"
+											/>
+										</label>
+
+										<label class="flex flex-col gap-gutter-xs">
+											<span
+												class="font-body text-label-lg text-on-surface"
+												data-design-text-token="label-lg"
+												>Số điện thoại</span
+											>
+											<input
+												type="tel"
+												required
+												placeholder="0905 123 456"
+												class="w-full rounded border border-outline-variant bg-surface-container-lowest px-gutter-md py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant tabular-nums focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none"
+											/>
+										</label>
+									</div>
+
+									<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+										<label class="flex flex-col gap-gutter-xs">
+											<span
+												class="font-body text-label-lg text-on-surface"
+												data-design-text-token="label-lg"
+												>Email</span
+											>
+											<input
+												type="email"
+												required
+												placeholder="minhanh@gmail.com"
+												class="w-full rounded border border-outline-variant bg-surface-container-lowest px-gutter-md py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none"
+											/>
+										</label>
+
+										<label class="flex flex-col gap-gutter-xs">
+											<span
+												class="font-body text-label-lg text-on-surface"
+												data-design-text-token="label-lg"
+												>Chủ đề</span
+											>
+											<select
+												class="w-full rounded border border-outline-variant bg-surface-container-lowest px-gutter-md py-2.5 font-body text-body-md text-on-surface focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none"
+											>
+												<option value="tu-van">Tư vấn chọn đặc sản</option>
+												<option value="don-hang">Kiểm tra tình trạng đơn hàng</option>
+												<option value="doanh-nghiep">Đặt quà doanh nghiệp</option>
+												<option value="hop-tac">Hợp tác đại lý &amp; phân phối</option>
+												<option value="gop-y">Góp ý chất lượng dịch vụ</option>
+											</select>
+										</label>
+									</div>
+
+									<label class="flex flex-col gap-gutter-xs">
+										<span
+											class="font-body text-label-lg text-on-surface"
+											data-design-text-token="label-lg"
+											>Nội dung</span
+										>
+										<textarea
+											rows="5"
+											required
+											placeholder="Chia sẻ câu hỏi hoặc yêu cầu của bạn với Hương Huế..."
+											class="w-full rounded border border-outline-variant bg-surface-container-lowest px-gutter-md py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none"
+										></textarea>
+									</label>
+
+									<div
+										class="pt-gutter-xs flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md"
+									>
+										<p
+											id="contact-form-status"
+											class="hidden font-body text-body-md text-primary flex items-center gap-gutter-xs"
+											data-design-text-token="body-md"
+										>
+											<span class="material-symbols-outlined text-title-md" aria-hidden="true"
+												>check_circle</span
+											>
+											<span>Cảm ơn bạn! Tin nhắn đã được gửi tới đội ngũ Hương Huế.</span>
+										</p>
+										<button
+											data-component-id="button-primary"
+											data-component-type="button"
+											data-component-variant="primary"
+											type="submit"
+											class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3 rounded bg-primary text-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary sm:ml-auto"
+										>
+											<span class="material-symbols-outlined text-title-md" aria-hidden="true"
+												>send</span
+											>
+											<span data-design-text-token="label-lg">Gửi tin nhắn</span>
+										</button>
+									</div>
+								</form>
+
+								<!-- Tab Panel 2: Đặt set quà theo yêu cầu (initially hidden) -->
+								<form
+									id="panel-gift"
+									role="tabpanel"
+									aria-labelledby="tab-btn-gift"
+									class="hidden flex flex-col gap-gutter-md"
+								>
+									<div
+										class="flex flex-col gap-gutter-xs pb-gutter-xs border-b border-outline-variant"
+									>
+										<h2
+											class="font-headline text-headline-md text-primary"
+											data-design-text-token="headline-md"
+										>
+											Thiết kế set quà Huế riêng theo ngân sách
+										</h2>
+										<p
+											class="font-body text-body-md text-on-surface-variant"
+											data-design-text-token="body-md"
+										>
+											Tùy chọn đặc sản bên trong hộp, in thiệp chúc mừng miễn phí và chiết khấu
+											riêng cho đơn từ 10 hộp.
+										</p>
+									</div>
+
+									<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+										<label class="flex flex-col gap-gutter-xs">
+											<span
+												class="font-body text-label-lg text-on-surface"
+												data-design-text-token="label-lg"
+												>Họ và tên</span
+											>
+											<input
+												type="text"
+												required
+												placeholder="Trần Hoàng Nam"
+												class="w-full rounded border border-outline-variant bg-surface-container-lowest px-gutter-md py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none"
+											/>
+										</label>
+
+										<label class="flex flex-col gap-gutter-xs">
+											<span
+												class="font-body text-label-lg text-on-surface"
+												data-design-text-token="label-lg"
+												>Số điện thoại</span
+											>
+											<input
+												type="tel"
+												required
+												placeholder="0914 688 999"
+												class="w-full rounded border border-outline-variant bg-surface-container-lowest px-gutter-md py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant tabular-nums focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none"
+											/>
+										</label>
+									</div>
+
+									<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+										<label class="flex flex-col gap-gutter-xs">
+											<span
+												class="font-body text-label-lg text-on-surface"
+												data-design-text-token="label-lg"
+												>Loại quà</span
+											>
+											<select
+												class="w-full rounded border border-outline-variant bg-surface-container-lowest px-gutter-md py-2.5 font-body text-body-md text-on-surface focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none"
+											>
+												<option value="tet-gia-dinh">Quà Tết gia đình</option>
+												<option value="doanh-nghiep">Quà doanh nghiệp</option>
+												<option value="sinh-nhat">Quà sinh nhật</option>
+												<option value="khac">Khác</option>
+											</select>
+										</label>
+
+										<label class="flex flex-col gap-gutter-xs">
+											<span
+												class="font-body text-label-lg text-on-surface"
+												data-design-text-token="label-lg"
+												>Ngân sách dự kiến / hộp</span
+											>
+											<select
+												class="w-full rounded border border-outline-variant bg-surface-container-lowest px-gutter-md py-2.5 font-body text-body-md text-on-surface tabular-nums focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none"
+											>
+												<option value="duoi-500">Dưới 500.000đ</option>
+												<option value="500-1000">500.000đ – 1.000.000đ</option>
+												<option value="tren-1000">Trên 1.000.000đ</option>
+											</select>
+										</label>
+									</div>
+
+									<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+										<label class="flex flex-col gap-gutter-xs">
+											<span
+												class="font-body text-label-lg text-on-surface"
+												data-design-text-token="label-lg"
+												>Số lượng hộp</span
+											>
+											<input
+												type="number"
+												min="1"
+												value="10"
+												class="w-full rounded border border-outline-variant bg-surface-container-lowest px-gutter-md py-2.5 font-body text-body-md text-on-surface tabular-nums focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none"
+											/>
+										</label>
+
+										<label class="flex flex-col gap-gutter-xs">
+											<span
+												class="font-body text-label-lg text-on-surface"
+												data-design-text-token="label-lg"
+												>Ngày cần nhận</span
+											>
+											<input
+												type="date"
+												class="w-full rounded border border-outline-variant bg-surface-container-lowest px-gutter-md py-2.5 font-body text-body-md text-on-surface tabular-nums focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none"
+											/>
+										</label>
+									</div>
+
+									<!-- Checkboxes of preferred products -->
+									<fieldset class="flex flex-col gap-gutter-xs">
+										<legend
+											class="font-body text-label-lg text-on-surface mb-gutter-xs"
+											data-design-text-token="label-lg"
+										>
+											Đặc sản muốn có trong set quà
+										</legend>
+										<div class="grid grid-cols-2 sm:grid-cols-3 gap-gutter-sm">
+											<label
+												class="flex items-center gap-gutter-xs p-2.5 rounded border border-outline-variant bg-surface-container-low cursor-pointer hover:border-primary"
+											>
+												<input
+													type="checkbox"
+													checked
+													class="rounded border-outline text-primary focus-visible:ring-2 focus-visible:ring-primary"
+												/>
+												<span
+													class="font-body text-body-md text-on-surface"
+													data-design-text-token="body-md"
+													>Mè xửng</span
+												>
+											</label>
+											<label
+												class="flex items-center gap-gutter-xs p-2.5 rounded border border-outline-variant bg-surface-container-low cursor-pointer hover:border-primary"
+											>
+												<input
+													type="checkbox"
+													checked
+													class="rounded border-outline text-primary focus-visible:ring-2 focus-visible:ring-primary"
+												/>
+												<span
+													class="font-body text-body-md text-on-surface"
+													data-design-text-token="body-md"
+													>Trà sen</span
+												>
+											</label>
+											<label
+												class="flex items-center gap-gutter-xs p-2.5 rounded border border-outline-variant bg-surface-container-low cursor-pointer hover:border-primary"
+											>
+												<input
+													type="checkbox"
+													class="rounded border-outline text-primary focus-visible:ring-2 focus-visible:ring-primary"
+												/>
+												<span
+													class="font-body text-body-md text-on-surface"
+													data-design-text-token="body-md"
+													>Tré</span
+												>
+											</label>
+											<label
+												class="flex items-center gap-gutter-xs p-2.5 rounded border border-outline-variant bg-surface-container-low cursor-pointer hover:border-primary"
+											>
+												<input
+													type="checkbox"
+													class="rounded border-outline text-primary focus-visible:ring-2 focus-visible:ring-primary"
+												/>
+												<span
+													class="font-body text-body-md text-on-surface"
+													data-design-text-token="body-md"
+													>Nem lụi</span
+												>
+											</label>
+											<label
+												class="flex items-center gap-gutter-xs p-2.5 rounded border border-outline-variant bg-surface-container-low cursor-pointer hover:border-primary"
+											>
+												<input
+													type="checkbox"
+													class="rounded border-outline text-primary focus-visible:ring-2 focus-visible:ring-primary"
+												/>
+												<span
+													class="font-body text-body-md text-on-surface"
+													data-design-text-token="body-md"
+													>Cà phê</span
+												>
+											</label>
+										</div>
+									</fieldset>
+
+									<label class="flex flex-col gap-gutter-xs">
+										<span
+											class="font-body text-label-lg text-on-surface"
+											data-design-text-token="label-lg"
+											>Lời chúc in trên thiệp</span
+										>
+										<input
+											type="text"
+											placeholder="Ví dụ: Kính chúc Quý đối tác năm mới An Khang Thịnh Vượng"
+											class="w-full rounded border border-outline-variant bg-surface-container-lowest px-gutter-md py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none"
+										/>
+									</label>
+
+									<label class="flex flex-col gap-gutter-xs">
+										<span
+											class="font-body text-label-lg text-on-surface"
+											data-design-text-token="label-lg"
+											>Ghi chú thêm</span
+										>
+										<textarea
+											rows="3"
+											placeholder="Yêu cầu gắn logo doanh nghiệp, xuất hóa đơn VAT hoặc địa chỉ giao nhiều điểm..."
+											class="w-full rounded border border-outline-variant bg-surface-container-lowest px-gutter-md py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus-visible:ring-2 focus-visible:ring-primary focus:outline-none"
+										></textarea>
+									</label>
+
+									<div
+										class="pt-gutter-xs flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md"
+									>
+										<p
+											id="gift-form-status"
+											class="hidden font-body text-body-md text-primary flex items-center gap-gutter-xs"
+											data-design-text-token="body-md"
+										>
+											<span class="material-symbols-outlined text-title-md" aria-hidden="true"
+												>check_circle</span
+											>
+											<span
+												>Yêu cầu đặt set quà đã được ghi nhận. Chúng tôi sẽ báo giá qua điện
+												thoại sớm nhất!</span
+											>
+										</p>
+										<button
+											data-component-id="button-primary"
+											data-component-type="button"
+											data-component-variant="primary"
+											type="submit"
+											class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3 rounded bg-primary text-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary sm:ml-auto"
+										>
+											<span class="material-symbols-outlined text-title-md" aria-hidden="true"
+												>card_giftcard</span
+											>
+											<span data-design-text-token="label-lg">Gửi yêu cầu đặt quà</span>
+										</button>
+									</div>
+								</form>
+							</div>
+						</div>
+					</div>
+				</section>
+
+				<!-- 4. FAQ Accordion (4 questions) -->
+				<section class="bg-surface-container-low py-section border-t border-outline-variant">
+					<div class="max-w-4xl mx-auto px-gutter-md lg:px-gutter-xl">
+						<div class="flex flex-col items-center text-center gap-gutter-sm mb-gutter-xl">
+							<div class="flex items-center gap-gutter-sm">
+								<span class="h-px w-8 bg-secondary"></span>
+								<span
+									class="font-body text-label-sm text-tertiary uppercase tracking-wider"
+									data-design-text-token="label-sm"
+									>Giải đáp nhanh</span
+								>
+								<span class="h-px w-8 bg-secondary"></span>
+							</div>
+							<h2
+								class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary"
+								data-design-text-token="headline-lg"
+							>
+								Câu hỏi thường gặp
+							</h2>
+						</div>
+
+						<div class="flex flex-col gap-gutter-md">
+							<!-- FAQ 1 (Open by default) -->
+							<div
+								class="bg-surface-container-lowest rounded-md border border-outline-variant overflow-hidden shadow-sm"
+							>
+								<button
+									type="button"
+									aria-expanded="true"
+									aria-controls="faq-answer-1"
+									class="faq-toggle w-full px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md text-left hover:bg-surface-container-low/50 transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+								>
+									<span
+										class="font-headline text-title-lg text-primary"
+										data-design-text-token="title-lg"
+										>Thời gian giao hàng toàn quốc mất bao lâu?</span
+									>
+									<span
+										class="material-symbols-outlined text-primary faq-icon transition-transform duration-state-change rotate-180 shrink-0"
+										aria-hidden="true"
+										>expand_more</span
+									>
+								</button>
+								<div
+									id="faq-answer-1"
+									class="px-gutter-lg pb-gutter-md border-t border-outline-variant/60 pt-gutter-sm"
+								>
+									<p
+										class="font-body text-body-md text-on-surface-variant text-pretty"
+										data-design-text-token="body-md"
+									>
+										Đơn hàng nội thành Huế được giao trong 2–4 giờ. Khách tại Đà Nẵng, Hà Nội,
+										TP.HCM và các tỉnh thành khác nhận hàng sau 24–48 giờ qua chuyển phát nhanh hoặc
+										vận chuyển lạnh đối với món mặn.
+									</p>
+								</div>
+							</div>
+
+							<!-- FAQ 2 -->
+							<div
+								class="bg-surface-container-lowest rounded-md border border-outline-variant overflow-hidden shadow-sm"
+							>
+								<button
+									type="button"
+									aria-expanded="false"
+									aria-controls="faq-answer-2"
+									class="faq-toggle w-full px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md text-left hover:bg-surface-container-low/50 transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+								>
+									<span
+										class="font-headline text-title-lg text-on-surface"
+										data-design-text-token="title-lg"
+										>Đặc sản Huế bảo quản như thế nào để giữ trọn hương vị?</span
+									>
+									<span
+										class="material-symbols-outlined text-on-surface-variant faq-icon transition-transform duration-state-change shrink-0"
+										aria-hidden="true"
+										>expand_more</span
+									>
+								</button>
+								<div
+									id="faq-answer-2"
+									class="hidden px-gutter-lg pb-gutter-md border-t border-outline-variant/60 pt-gutter-sm"
+								>
+									<p
+										class="font-body text-body-md text-on-surface-variant text-pretty"
+										data-design-text-token="body-md"
+									>
+										Mè xửng, kẹo cau, trà sen và cà phê để nơi khô ráo thoáng mát, tránh ánh nắng
+										trực tiếp trong 3–6 tháng. Tré và nem lụi hút chân không nên bảo quản ngăn mát
+										tủ lạnh (0–5°C) và dùng ngon nhất trong vòng 7–14 ngày.
+									</p>
+								</div>
+							</div>
+
+							<!-- FAQ 3 -->
+							<div
+								class="bg-surface-container-lowest rounded-md border border-outline-variant overflow-hidden shadow-sm"
+							>
+								<button
+									type="button"
+									aria-expanded="false"
+									aria-controls="faq-answer-3"
+									class="faq-toggle w-full px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md text-left hover:bg-surface-container-low/50 transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+								>
+									<span
+										class="font-headline text-title-lg text-on-surface"
+										data-design-text-token="title-lg"
+										>Đặt set quà số lượng lớn có được chiết khấu và in thiệp riêng không?</span
+									>
+									<span
+										class="material-symbols-outlined text-on-surface-variant faq-icon transition-transform duration-state-change shrink-0"
+										aria-hidden="true"
+										>expand_more</span
+									>
+								</button>
+								<div
+									id="faq-answer-3"
+									class="hidden px-gutter-lg pb-gutter-md border-t border-outline-variant/60 pt-gutter-sm"
+								>
+									<p
+										class="font-body text-body-md text-on-surface-variant text-pretty"
+										data-design-text-token="body-md"
+									>
+										Có. Đơn hàng từ 10 hộp trở lên được áp dụng mức chiết khấu từ 5%–15% tùy số
+										lượng, miễn phí thiết kế và in thiệp chúc mừng theo lời nhắn riêng, hỗ trợ dán
+										tem logo doanh nghiệp và xuất đầy đủ hóa đơn VAT.
+									</p>
+								</div>
+							</div>
+
+							<!-- FAQ 4 -->
+							<div
+								class="bg-surface-container-lowest rounded-md border border-outline-variant overflow-hidden shadow-sm"
+							>
+								<button
+									type="button"
+									aria-expanded="false"
+									aria-controls="faq-answer-4"
+									class="faq-toggle w-full px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md text-left hover:bg-surface-container-low/50 transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+								>
+									<span
+										class="font-headline text-title-lg text-on-surface"
+										data-design-text-token="title-lg"
+										>Chính sách đổi trả nếu sản phẩm bị hư hỏng khi vận chuyển ra sao?</span
+									>
+									<span
+										class="material-symbols-outlined text-on-surface-variant faq-icon transition-transform duration-state-change shrink-0"
+										aria-hidden="true"
+										>expand_more</span
+									>
+								</button>
+								<div
+									id="faq-answer-4"
+									class="hidden px-gutter-lg pb-gutter-md border-t border-outline-variant/60 pt-gutter-sm"
+								>
+									<p
+										class="font-body text-body-md text-on-surface-variant text-pretty"
+										data-design-text-token="body-md"
+									>
+										Hương Huế cam kết đổi mới 100% hoặc hoàn tiền trong vòng 48 giờ kể từ khi nhận
+										hàng nếu hộp quà bị móp méo, rách niêm phong hoặc sản phẩm không đạt chất lượng
+										như mô tả.
+									</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+			</main>
+
+			<!-- 5. Shared Footer -->
+			<footer id="lien-he" class="bg-primary text-surface border-t-4 border-secondary">
+				<div
+					class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-section grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl"
+				>
+					<div class="flex flex-col gap-gutter-md">
+						<div class="flex items-center gap-gutter-sm">
+							<svg
+								width="40"
+								height="40"
+								viewBox="0 0 48 48"
+								fill="none"
+								xmlns="http://www.w3.org/2000/svg"
+								aria-hidden="true"
+								class="shrink-0"
+							>
+								<circle
+									cx="24"
+									cy="24"
+									r="22"
+									fill="#6B2D5C"
+									stroke="#D4A017"
+									stroke-width="2"
+								></circle>
+								<path
+									d="M11 24C15 21 19 17 24 14C29 17 33 21 37 24"
+									stroke="#D4A017"
+									stroke-width="2"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+								></path>
+								<path d="M15 24H33V27H15V24Z" fill="#D4A017"></path>
+								<path
+									d="M12 31.5C15.5 29.5 19.5 33.5 24 31.5C28.5 29.5 32.5 33.5 36 31.5"
+									stroke="#FBF6EC"
+									stroke-width="1.75"
+									stroke-linecap="round"
+								></path>
+								<path
+									d="M14 36C17.5 34.2 21 37.5 24 36C27 34.5 30.5 37.5 34 36"
+									stroke="#D4A017"
+									stroke-width="1.5"
+									stroke-linecap="round"
+								></path>
+							</svg>
+							<div class="flex flex-col">
+								<span
+									class="font-headline text-title-lg text-on-primary leading-none"
+									data-design-text-token="title-lg"
+									>Hương Huế</span
+								>
+								<span
+									class="font-body text-label-sm text-secondary-container tracking-widest uppercase mt-0.5"
+									data-design-text-token="label-sm"
+									>ĐẶC SẢN CỐ ĐÔ</span
+								>
+							</div>
+						</div>
+						<p
+							class="font-body text-body-md text-secondary-container text-pretty"
+							data-design-text-token="body-md"
+						>
+							Gìn giữ và lan tỏa hương vị ẩm thực cố đô Huế nguyên bản qua từng món đặc sản và hộp quà
+							biếu trang nhã.
+						</p>
+					</div>
+
+					<div class="flex flex-col gap-gutter-sm">
+						<h3
+							class="font-headline text-title-lg text-on-primary mb-gutter-xs"
+							data-design-text-token="title-lg"
+						>
+							Liên kết nhanh
+						</h3>
+						<a
+							href="index.html"
+							class="font-body text-body-md text-secondary-container hover:text-on-primary"
+							data-design-text-token="body-md"
+							>Trang chủ</a
+						>
+						<a
+							href="products.html"
+							class="font-body text-body-md text-secondary-container hover:text-on-primary"
+							data-design-text-token="body-md"
+							>Sản phẩm</a
+						>
+						<a
+							href="gift-sets.html"
+							class="font-body text-body-md text-secondary-container hover:text-on-primary"
+							data-design-text-token="body-md"
+							>Set quà biếu</a
+						>
+						<a
+							href="stories.html"
+							class="font-body text-body-md text-secondary-container hover:text-on-primary"
+							data-design-text-token="body-md"
+							>Câu chuyện Huế</a
+						>
+					</div>
+
+					<div class="flex flex-col gap-gutter-sm">
+						<h3
+							class="font-headline text-title-lg text-on-primary mb-gutter-xs"
+							data-design-text-token="title-lg"
+						>
+							Chính sách
+						</h3>
+						<a
+							href="#doi-tra"
+							class="font-body text-body-md text-secondary-container hover:text-on-primary"
+							data-design-text-token="body-md"
+							>Chính sách đổi trả</a
+						>
+						<a
+							href="#van-chuyen"
+							class="font-body text-body-md text-secondary-container hover:text-on-primary"
+							data-design-text-token="body-md"
+							>Chính sách vận chuyển</a
+						>
+						<a
+							href="#thanh-toan"
+							class="font-body text-body-md text-secondary-container hover:text-on-primary"
+							data-design-text-token="body-md"
+							>Hướng dẫn thanh toán</a
+						>
+						<a
+							href="#bao-quan"
+							class="font-body text-body-md text-secondary-container hover:text-on-primary"
+							data-design-text-token="body-md"
+							>Bảo quản thực phẩm</a
+						>
+					</div>
+
+					<div class="flex flex-col gap-gutter-sm">
+						<h3
+							class="font-headline text-title-lg text-on-primary mb-gutter-xs"
+							data-design-text-token="title-lg"
+						>
+							Liên hệ
+						</h3>
+						<p
+							class="font-body text-body-md text-secondary-container flex items-start gap-gutter-xs"
+							data-design-text-token="body-md"
+						>
+							<span class="material-symbols-outlined text-title-md shrink-0 mt-0.5" aria-hidden="true"
+								>location_on</span
+							>
+							<span>28 Lê Lợi, Phường Phú Hội, TP. Huế</span>
+						</p>
+						<p
+							class="font-body text-body-md text-secondary-container flex items-center gap-gutter-xs tabular-nums"
+							data-design-text-token="body-md"
+						>
+							<span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true"
+								>call</span
+							>
+							<span>0234 3826 999</span>
+						</p>
+						<p
+							class="font-body text-body-md text-secondary-container flex items-center gap-gutter-xs"
+							data-design-text-token="body-md"
+						>
+							<span class="material-symbols-outlined text-title-md shrink-0" aria-hidden="true"
+								>mail</span
+							>
+							<span>chao@huonghue.vn</span>
+						</p>
+						<div class="flex items-center gap-gutter-sm pt-gutter-xs">
+							<a
+								href="#facebook"
+								aria-label="Facebook Hương Huế"
+								class="w-9 h-9 rounded-full border border-secondary flex items-center justify-center text-secondary-container hover:bg-secondary hover:text-on-secondary transition-colors duration-state-change"
+							>
+								<span class="material-symbols-outlined text-title-md" aria-hidden="true">public</span>
+							</a>
+							<a
+								href="#instagram"
+								aria-label="Instagram Hương Huế"
+								class="w-9 h-9 rounded-full border border-secondary flex items-center justify-center text-secondary-container hover:bg-secondary hover:text-on-secondary transition-colors duration-state-change"
+							>
+								<span class="material-symbols-outlined text-title-md" aria-hidden="true"
+									>photo_camera</span
+								>
+							</a>
+							<a
+								href="#zalo"
+								aria-label="Zalo Hương Huế"
+								class="w-9 h-9 rounded-full border border-secondary flex items-center justify-center text-secondary-container hover:bg-secondary hover:text-on-secondary transition-colors duration-state-change"
+							>
+								<span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+							</a>
+						</div>
+					</div>
+				</div>
+
+				<div class="border-t border-secondary/40">
+					<div
+						class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-gutter-md flex flex-col sm:flex-row items-center justify-between gap-gutter-xs"
+					>
+						<p class="font-body text-label-sm text-secondary-container" data-design-text-token="label-sm">
+							© 2026 Hương Huế
+						</p>
+						<p class="font-body text-label-sm text-secondary-container" data-design-text-token="label-sm">
+							Tinh hoa ẩm thực &amp; quà biếu Cố Đô
+						</p>
+					</div>
+				</div>
+			</footer>
+		</div>
+
+		<script>
+			(function () {
+				// Mobile nav toggle
+				var menuBtn = document.getElementById("mobile-menu-btn");
+				var drawer = document.getElementById("mobile-nav-drawer");
+				if (menuBtn && drawer) {
+					menuBtn.addEventListener("click", function () {
+						var isHidden = drawer.classList.contains("hidden");
+						drawer.classList.toggle("hidden");
+						menuBtn.setAttribute("aria-expanded", isHidden ? "true" : "false");
+					});
+				}
+
+				// Tab switcher
+				var btnContact = document.getElementById("tab-btn-contact");
+				var btnGift = document.getElementById("tab-btn-gift");
+				var panelContact = document.getElementById("panel-contact");
+				var panelGift = document.getElementById("panel-gift");
+
+				function activateTab(isGift) {
+					if (isGift) {
+						btnGift.setAttribute("aria-selected", "true");
+						btnGift.className =
+							"px-gutter-md py-2.5 rounded bg-primary text-on-primary font-body text-label-lg transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary";
+						btnContact.setAttribute("aria-selected", "false");
+						btnContact.className =
+							"px-gutter-md py-2.5 rounded text-on-surface-variant hover:text-primary font-body text-label-lg transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary";
+						panelGift.classList.remove("hidden");
+						panelContact.classList.add("hidden");
+					} else {
+						btnContact.setAttribute("aria-selected", "true");
+						btnContact.className =
+							"px-gutter-md py-2.5 rounded bg-primary text-on-primary font-body text-label-lg transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary";
+						btnGift.setAttribute("aria-selected", "false");
+						btnGift.className =
+							"px-gutter-md py-2.5 rounded text-on-surface-variant hover:text-primary font-body text-label-lg transition-colors duration-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary";
+						panelContact.classList.remove("hidden");
+						panelGift.classList.add("hidden");
+					}
+				}
+
+				if (btnContact && btnGift) {
+					btnContact.addEventListener("click", function () {
+						activateTab(false);
+					});
+					btnGift.addEventListener("click", function () {
+						activateTab(true);
+					});
+				}
+
+				// Form submission feedback
+				var contactStatus = document.getElementById("contact-form-status");
+				var giftStatus = document.getElementById("gift-form-status");
+				if (panelContact && contactStatus) {
+					panelContact.addEventListener("submit", function (e) {
+						e.preventDefault();
+						contactStatus.classList.remove("hidden");
+					});
+				}
+				if (panelGift && giftStatus) {
+					panelGift.addEventListener("submit", function (e) {
+						e.preventDefault();
+						giftStatus.classList.remove("hidden");
+					});
+				}
+
+				// FAQ Accordion
+				var faqToggles = document.querySelectorAll(".faq-toggle");
+				faqToggles.forEach(function (btn) {
+					btn.addEventListener("click", function () {
+						var targetId = btn.getAttribute("aria-controls");
+						var answer = document.getElementById(targetId);
+						var icon = btn.querySelector(".faq-icon");
+						var isExpanded = btn.getAttribute("aria-expanded") === "true";
+						if (answer) {
+							answer.classList.toggle("hidden", isExpanded);
+							btn.setAttribute("aria-expanded", isExpanded ? "false" : "true");
+							if (icon) {
+								icon.classList.toggle("rotate-180", !isExpanded);
+							}
+						}
+					});
+				});
+			})();
+		</script>
+	</body>
+</html>
