@@ -4,109 +4,10 @@
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<title>Hương Huế — Đặc Sản Cố Đô</title>
-		<link rel="icon" href="assets/images/logo.svg" sizes="any" type="image/svg+xml" />
+		<link rel="icon" href="../assets/images/logo.svg" sizes="any" type="image/svg+xml" />
 
 		<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-		<script id="tailwind-config">
-			/** @type {import('tailwindcss').Config} */
-			globalThis.tailwind = globalThis.tailwind || {};
-			globalThis.tailwind.config = {
-				darkMode: "class",
-				theme: {
-					extend: {
-						colors: {
-							"imperial-purple": "#6B2D5C",
-							"imperial-gold": "#D4A017",
-							"brick-red": "#B5442E",
-							"cream-bg": "#FBF6EC",
-							"ink-text": "#2E2327",
-							primary: "#6B2D5C",
-							"on-primary": "#FFFFFF",
-							"primary-container": "#FFECF5",
-							"on-primary-container": "#3A0130",
-							secondary: "#D4A017",
-							"on-secondary": "#261A00",
-							"secondary-container": "#FFEFD5",
-							"on-secondary-container": "#402D00",
-							tertiary: "#B5442E",
-							"on-tertiary": "#FFFFFF",
-							"tertiary-container": "#FFEDE9",
-							"on-tertiary-container": "#650B00",
-							surface: "#FBF6EC",
-							"on-surface": "#2E2327",
-							"surface-container-lowest": "#FFFFFF",
-							"surface-container-low": "#F5F0E6",
-							"surface-container": "#E7E2D8",
-							"on-surface-variant": "#50434B",
-							outline: "#82737B",
-							"outline-variant": "#E7E2D8",
-							error: "#BA1A1A",
-							"on-error": "#FFFFFF",
-						},
-						borderRadius: {
-							sm: "4px",
-							DEFAULT: "8px",
-							md: "12px",
-							lg: "16px",
-							xl: "24px",
-							full: "9999px",
-						},
-						spacing: {
-							"gutter-xs": "4px",
-							"gutter-sm": "8px",
-							"gutter-md": "16px",
-							"gutter-lg": "24px",
-							"gutter-xl": "32px",
-							section: "48px",
-							"section-lg": "64px",
-							"page-margin": "24px",
-						},
-						fontFamily: {
-							display: ['"Playfair Display"', "sans-serif"],
-							headline: ['"Playfair Display"', "sans-serif"],
-							title: ['"Nunito"', "sans-serif"],
-							body: ['"Nunito"', "sans-serif"],
-							label: ['"Nunito"', "sans-serif"],
-						},
-						fontSize: {
-							"display-lg": ["48px", { lineHeight: "56px", letterSpacing: "-0.5px", fontWeight: "700" }],
-							"display-lg-mobile": [
-								"32px",
-								{ lineHeight: "40px", letterSpacing: "-0.25px", fontWeight: "700" },
-							],
-							"headline-lg": [
-								"34px",
-								{ lineHeight: "42px", letterSpacing: "-0.25px", fontWeight: "700" },
-							],
-							"headline-lg-mobile": [
-								"26px",
-								{ lineHeight: "34px", letterSpacing: "-0.15px", fontWeight: "700" },
-							],
-							"headline-md": ["24px", { lineHeight: "32px", letterSpacing: "0px", fontWeight: "600" }],
-							"title-lg": ["20px", { lineHeight: "28px", letterSpacing: "0px", fontWeight: "600" }],
-							"title-md": ["16px", { lineHeight: "24px", letterSpacing: "0px", fontWeight: "700" }],
-							"body-lg": ["16px", { lineHeight: "26px", letterSpacing: "0px", fontWeight: "400" }],
-							"body-md": ["14px", { lineHeight: "22px", letterSpacing: "0px", fontWeight: "400" }],
-							"label-lg": ["14px", { lineHeight: "20px", letterSpacing: "0.25px", fontWeight: "700" }],
-							"label-sm": ["12px", { lineHeight: "16px", letterSpacing: "0.3px", fontWeight: "700" }],
-						},
-						transitionDuration: {
-							"state-change": "150ms",
-							"card-hover": "200ms",
-						},
-						transitionDelay: {
-							"state-change": "0ms",
-							"card-hover": "0ms",
-						},
-						transitionTimingFunction: {
-							"state-change": "ease-out",
-							"card-hover": "cubic-bezier(0.2, 0, 0, 1)",
-						},
-					},
-				},
-			};
-			if (typeof module !== "undefined") module.exports = globalThis.tailwind.config;
-		</script>
+		<script src="../assets/scripts/tailwind-config.js"></script>
 		<link
 			href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap"
 			rel="stylesheet"
@@ -115,22 +16,7 @@
 			href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
 			rel="stylesheet"
 		/>
-		<style>
-			.material-symbols-outlined,
-			.material-symbols-rounded,
-			.material-symbols-sharp,
-			.material-icons {
-				display: inline-block;
-				width: 1em;
-				height: 1em;
-				line-height: 1 !important;
-				box-sizing: content-box;
-				overflow: hidden;
-				white-space: nowrap;
-				direction: ltr;
-				vertical-align: middle;
-			}
-		</style>
+		<link rel="stylesheet" href="../assets/styles/main.css" />
 	</head>
 	<body class="bg-surface text-on-surface font-body antialiased">
 		<div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
@@ -370,7 +256,7 @@
 				<!-- 2. Hero Banner -->
 				<section id="trang-chu" class="relative overflow-hidden bg-primary">
 					<img
-						src="assets/images/hero-ngomon-song-huong.jpg"
+						src="../assets/images/hero-ngomon-song-huong.jpg"
 						alt="Hoàng hôn trên sông Hương và Ngọ Môn Kinh Thành Huế"
 						class="absolute inset-0 w-full h-full object-cover"
 					/>
@@ -595,7 +481,7 @@
 							>
 								<div class="relative aspect-[4/3] bg-surface-container overflow-hidden">
 									<img
-										src="assets/images/me-xung.jpg"
+										src="../assets/images/me-xung.jpg"
 										alt="Mè Xửng Dẻo Thiên Hương"
 										class="w-full h-full object-cover"
 									/>
@@ -619,8 +505,7 @@
 										</h3>
 										<div class="flex items-center gap-1 text-secondary">
 											<span
-												class="material-symbols-outlined text-body-md"
-												style="font-variation-settings: &quot;FILL&quot; 1"
+												class="material-symbols-outlined text-body-md icon-fill"
 												aria-hidden="true"
 												>star</span
 											>
@@ -662,7 +547,7 @@
 							>
 								<div class="relative aspect-[4/3] bg-surface-container overflow-hidden">
 									<img
-										src="assets/images/tre-hue.png"
+										src="../assets/images/tre-hue.png"
 										alt="Tré Huế Lá Chuối Gia Truyền"
 										class="w-full h-full object-cover"
 									/>
@@ -686,8 +571,7 @@
 										</h3>
 										<div class="flex items-center gap-1 text-secondary">
 											<span
-												class="material-symbols-outlined text-body-md"
-												style="font-variation-settings: &quot;FILL&quot; 1"
+												class="material-symbols-outlined text-body-md icon-fill"
 												aria-hidden="true"
 												>star</span
 											>
@@ -729,7 +613,7 @@
 							>
 								<div class="relative aspect-[4/3] bg-surface-container overflow-hidden">
 									<img
-										src="assets/images/tra-sen.jpg"
+										src="../assets/images/tra-sen.jpg"
 										alt="Trà Sen Hồ Tịnh Tâm"
 										class="w-full h-full object-cover"
 									/>
@@ -753,8 +637,7 @@
 										</h3>
 										<div class="flex items-center gap-1 text-secondary">
 											<span
-												class="material-symbols-outlined text-body-md"
-												style="font-variation-settings: &quot;FILL&quot; 1"
+												class="material-symbols-outlined text-body-md icon-fill"
 												aria-hidden="true"
 												>star</span
 											>
@@ -796,7 +679,7 @@
 							>
 								<div class="relative aspect-[4/3] bg-surface-container overflow-hidden">
 									<img
-										src="assets/images/hop-qua-ngu-vi.jpg"
+										src="../assets/images/hop-qua-ngu-vi.jpg"
 										alt="Hộp Quà Ngũ Vị Cố Đô"
 										class="w-full h-full object-cover"
 									/>
@@ -820,8 +703,7 @@
 										</h3>
 										<div class="flex items-center gap-1 text-secondary">
 											<span
-												class="material-symbols-outlined text-body-md"
-												style="font-variation-settings: &quot;FILL&quot; 1"
+												class="material-symbols-outlined text-body-md icon-fill"
 												aria-hidden="true"
 												>star</span
 											>
@@ -887,7 +769,7 @@
 						>
 							<div class="relative aspect-[4/3] bg-surface-container overflow-hidden">
 								<img
-									src="assets/images/mam-ruoc-hue.png"
+									src="../assets/images/mam-ruoc-hue.png"
 									alt="Mắm Ruốc Huế Cô Ri"
 									class="w-full h-full object-cover"
 								/>
@@ -945,7 +827,7 @@
 						>
 							<div class="relative aspect-[4/3] bg-surface-container overflow-hidden">
 								<img
-									src="assets/images/banh-ep-kho.png"
+									src="../assets/images/banh-ep-kho.png"
 									alt="Bánh Ép Khô Thuận An"
 									class="w-full h-full object-cover"
 								/>
@@ -1003,7 +885,7 @@
 						>
 							<div class="relative aspect-[4/3] bg-surface-container overflow-hidden">
 								<img
-									src="assets/images/nem-lui.png"
+									src="../assets/images/nem-lui.png"
 									alt="Nem lụi Sả Tươi Đóng Gói"
 									class="w-full h-full object-cover"
 								/>
@@ -1061,7 +943,7 @@
 						>
 							<div class="relative aspect-[4/3] bg-surface-container overflow-hidden">
 								<img
-									src="assets/images/ca-phe.jpg"
+									src="../assets/images/ca-phe.jpg"
 									alt="Cà Phê Muối &amp; Rang Mộc Huế"
 									class="w-full h-full object-cover"
 								/>
@@ -1115,7 +997,7 @@
 				<section id="set-qua" class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl pb-section">
 					<div class="relative rounded-md overflow-hidden border border-secondary bg-primary">
 						<img
-							src="assets/images/set-qua-tet.jpg"
+							src="../assets/images/set-qua-tet.jpg"
 							alt="Bộ sưu tập hộp quà Tết Hương Huế"
 							class="absolute inset-0 w-full h-full object-cover"
 						/>
@@ -1170,7 +1052,7 @@
 					>
 						<div class="rounded-md overflow-hidden border border-outline-variant shadow-sm">
 							<img
-								src="assets/images/nghe-nhan-lang-nghe.jpg"
+								src="../assets/images/nghe-nhan-lang-nghe.jpg"
 								alt="Nghệ nhân làng nghề truyền thống tại Huế"
 								class="w-full aspect-[4/3] object-cover"
 							/>
@@ -1319,32 +1201,27 @@
 							>
 								<div class="flex items-center gap-1 text-secondary" aria-label="Đánh giá 5 sao">
 									<span
-										class="material-symbols-outlined text-title-md"
-										style="font-variation-settings: &quot;FILL&quot; 1"
+										class="material-symbols-outlined text-title-md icon-fill"
 										aria-hidden="true"
 										>star</span
 									>
 									<span
-										class="material-symbols-outlined text-title-md"
-										style="font-variation-settings: &quot;FILL&quot; 1"
+										class="material-symbols-outlined text-title-md icon-fill"
 										aria-hidden="true"
 										>star</span
 									>
 									<span
-										class="material-symbols-outlined text-title-md"
-										style="font-variation-settings: &quot;FILL&quot; 1"
+										class="material-symbols-outlined text-title-md icon-fill"
 										aria-hidden="true"
 										>star</span
 									>
 									<span
-										class="material-symbols-outlined text-title-md"
-										style="font-variation-settings: &quot;FILL&quot; 1"
+										class="material-symbols-outlined text-title-md icon-fill"
 										aria-hidden="true"
 										>star</span
 									>
 									<span
-										class="material-symbols-outlined text-title-md"
-										style="font-variation-settings: &quot;FILL&quot; 1"
+										class="material-symbols-outlined text-title-md icon-fill"
 										aria-hidden="true"
 										>star</span
 									>
@@ -1377,32 +1254,27 @@
 							>
 								<div class="flex items-center gap-1 text-secondary" aria-label="Đánh giá 5 sao">
 									<span
-										class="material-symbols-outlined text-title-md"
-										style="font-variation-settings: &quot;FILL&quot; 1"
+										class="material-symbols-outlined text-title-md icon-fill"
 										aria-hidden="true"
 										>star</span
 									>
 									<span
-										class="material-symbols-outlined text-title-md"
-										style="font-variation-settings: &quot;FILL&quot; 1"
+										class="material-symbols-outlined text-title-md icon-fill"
 										aria-hidden="true"
 										>star</span
 									>
 									<span
-										class="material-symbols-outlined text-title-md"
-										style="font-variation-settings: &quot;FILL&quot; 1"
+										class="material-symbols-outlined text-title-md icon-fill"
 										aria-hidden="true"
 										>star</span
 									>
 									<span
-										class="material-symbols-outlined text-title-md"
-										style="font-variation-settings: &quot;FILL&quot; 1"
+										class="material-symbols-outlined text-title-md icon-fill"
 										aria-hidden="true"
 										>star</span
 									>
 									<span
-										class="material-symbols-outlined text-title-md"
-										style="font-variation-settings: &quot;FILL&quot; 1"
+										class="material-symbols-outlined text-title-md icon-fill"
 										aria-hidden="true"
 										>star</span
 									>
@@ -1435,32 +1307,27 @@
 							>
 								<div class="flex items-center gap-1 text-secondary" aria-label="Đánh giá 5 sao">
 									<span
-										class="material-symbols-outlined text-title-md"
-										style="font-variation-settings: &quot;FILL&quot; 1"
+										class="material-symbols-outlined text-title-md icon-fill"
 										aria-hidden="true"
 										>star</span
 									>
 									<span
-										class="material-symbols-outlined text-title-md"
-										style="font-variation-settings: &quot;FILL&quot; 1"
+										class="material-symbols-outlined text-title-md icon-fill"
 										aria-hidden="true"
 										>star</span
 									>
 									<span
-										class="material-symbols-outlined text-title-md"
-										style="font-variation-settings: &quot;FILL&quot; 1"
+										class="material-symbols-outlined text-title-md icon-fill"
 										aria-hidden="true"
 										>star</span
 									>
 									<span
-										class="material-symbols-outlined text-title-md"
-										style="font-variation-settings: &quot;FILL&quot; 1"
+										class="material-symbols-outlined text-title-md icon-fill"
 										aria-hidden="true"
 										>star</span
 									>
 									<span
-										class="material-symbols-outlined text-title-md"
-										style="font-variation-settings: &quot;FILL&quot; 1"
+										class="material-symbols-outlined text-title-md icon-fill"
 										aria-hidden="true"
 										>star</span
 									>
@@ -1772,7 +1639,7 @@
 					<div class="relative bg-surface-container aspect-[4/3] md:aspect-auto md:min-h-[420px]">
 						<img
 							id="modal-product-image"
-							src="assets/images/me-xung.jpg"
+							src="../assets/images/me-xung.jpg"
 							alt="Hình ảnh sản phẩm"
 							class="w-full h-full object-cover"
 						/>
@@ -1806,8 +1673,7 @@
 							<div class="flex flex-wrap items-center gap-gutter-md pt-1">
 								<div class="flex items-center gap-1 text-secondary">
 									<span
-										class="material-symbols-outlined text-body-md"
-										style="font-variation-settings: &quot;FILL&quot; 1"
+										class="material-symbols-outlined text-body-md icon-fill"
 										aria-hidden="true"
 										>star</span
 									>
@@ -1991,7 +1857,7 @@
 				var products = {
 					"me-xung": {
 						title: "Mè Xửng Dẻo Thiên Hương",
-						image: "assets/images/me-xung.jpg",
+						image: "../assets/images/me-xung.jpg",
 						badge: "Đặc sản",
 						badgeClass: "bg-tertiary text-on-tertiary",
 						rating: "4.9 (142 đánh giá)",
@@ -2005,7 +1871,7 @@
 					},
 					"tre-hue": {
 						title: "Tré Huế Lá Chuối Gia Truyền",
-						image: "assets/images/tre-hue.png",
+						image: "../assets/images/tre-hue.png",
 						badge: "Đặc sản",
 						badgeClass: "bg-tertiary text-on-tertiary",
 						rating: "4.8 (96 đánh giá)",
@@ -2018,7 +1884,7 @@
 					},
 					"tra-sen": {
 						title: "Trà Sen Hồ Tịnh Tâm",
-						image: "assets/images/tra-sen.jpg",
+						image: "../assets/images/tra-sen.jpg",
 						badge: "Đặc sản",
 						badgeClass: "bg-tertiary text-on-tertiary",
 						rating: "5.0 (84 đánh giá)",
@@ -2032,7 +1898,7 @@
 					},
 					"set-ngu-vi": {
 						title: "Hộp Quà Ngũ Vị Cố Đô",
-						image: "assets/images/hop-qua-ngu-vi.jpg",
+						image: "../assets/images/hop-qua-ngu-vi.jpg",
 						badge: "Đặc sản",
 						badgeClass: "bg-tertiary text-on-tertiary",
 						rating: "4.9 (215 đánh giá)",
@@ -2046,7 +1912,7 @@
 					},
 					"ruoc-hue": {
 						title: "Mắm Ruốc Huế Cô Ri",
-						image: "assets/images/mam-ruoc-hue.png",
+						image: "../assets/images/mam-ruoc-hue.png",
 						badge: "Top 1",
 						badgeClass: "bg-secondary text-on-secondary",
 						rating: "4.9 (310 đánh giá)",
@@ -2060,7 +1926,7 @@
 					},
 					"banh-ep": {
 						title: "Bánh Ép Khô Thuận An",
-						image: "assets/images/banh-ep-kho.png",
+						image: "../assets/images/banh-ep-kho.png",
 						badge: "Top 2",
 						badgeClass: "bg-secondary text-on-secondary",
 						rating: "4.8 (248 đánh giá)",
@@ -2074,7 +1940,7 @@
 					},
 					"nem-lua": {
 						title: "Nem lụi Sả Tươi Huế",
-						image: "assets/images/nem-lui.png",
+						image: "../assets/images/nem-lui.png",
 						badge: "Top 3",
 						badgeClass: "bg-secondary text-on-secondary",
 						rating: "4.9 (192 đánh giá)",
@@ -2087,7 +1953,7 @@
 					},
 					"ca-phe": {
 						title: "Cà Phê Rang Mộc Kinh Kỳ",
-						image: "assets/images/ca-phe.jpg",
+						image: "../assets/images/ca-phe.jpg",
 						badge: "Bán chạy",
 						badgeClass: "bg-primary-container text-on-primary-container",
 						rating: "4.8 (164 đánh giá)",

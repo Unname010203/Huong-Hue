@@ -1,0 +1,24 @@
+/*
+ * Hương Huế — style dùng chung cho tất cả các trang (thư mục pages/)
+ */
+
+/* Icon Material Symbols: hiển thị inline, canh giữa theo chiều cao dòng chữ */
+.material-symbols-outlined,
+.material-symbols-rounded,
+.material-symbols-sharp,
+.material-icons {
+	display: inline-block;
+	width: 1em;
+	height: 1em;
+	line-height: 1 !important;
+	box-sizing: content-box;
+	overflow: hidden;
+	white-space: nowrap;
+	direction: ltr;
+	vertical-align: middle;
+}
+
+/* Icon Material Symbols hiển thị ở trạng thái đã tô đầy (filled) */
+.icon-fill {
+	font-variation-settings: "FILL" 1;
+}

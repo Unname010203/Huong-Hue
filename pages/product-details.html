@@ -4,109 +4,10 @@
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<title>Mè Xửng Dẻo Thiên Hương — Hương Huế</title>
-		<link rel="icon" href="assets/images/logo.svg" sizes="any" type="image/svg+xml" />
+		<link rel="icon" href="../assets/images/logo.svg" sizes="any" type="image/svg+xml" />
 
 		<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-		<script id="tailwind-config">
-			/** @type {import('tailwindcss').Config} */
-			globalThis.tailwind = globalThis.tailwind || {};
-			globalThis.tailwind.config = {
-				darkMode: "class",
-				theme: {
-					extend: {
-						colors: {
-							"imperial-purple": "#6B2D5C",
-							"imperial-gold": "#D4A017",
-							"brick-red": "#B5442E",
-							"cream-bg": "#FBF6EC",
-							"ink-text": "#2E2327",
-							primary: "#6B2D5C",
-							"on-primary": "#FFFFFF",
-							"primary-container": "#FFECF5",
-							"on-primary-container": "#3A0130",
-							secondary: "#D4A017",
-							"on-secondary": "#261A00",
-							"secondary-container": "#FFEFD5",
-							"on-secondary-container": "#402D00",
-							tertiary: "#B5442E",
-							"on-tertiary": "#FFFFFF",
-							"tertiary-container": "#FFEDE9",
-							"on-tertiary-container": "#650B00",
-							surface: "#FBF6EC",
-							"on-surface": "#2E2327",
-							"surface-container-lowest": "#FFFFFF",
-							"surface-container-low": "#F5F0E6",
-							"surface-container": "#E7E2D8",
-							"on-surface-variant": "#50434B",
-							outline: "#82737B",
-							"outline-variant": "#E7E2D8",
-							error: "#BA1A1A",
-							"on-error": "#FFFFFF",
-						},
-						borderRadius: {
-							sm: "4px",
-							DEFAULT: "8px",
-							md: "12px",
-							lg: "16px",
-							xl: "24px",
-							full: "9999px",
-						},
-						spacing: {
-							"gutter-xs": "4px",
-							"gutter-sm": "8px",
-							"gutter-md": "16px",
-							"gutter-lg": "24px",
-							"gutter-xl": "32px",
-							section: "48px",
-							"section-lg": "64px",
-							"page-margin": "24px",
-						},
-						fontFamily: {
-							display: ['"Playfair Display"', "sans-serif"],
-							headline: ['"Playfair Display"', "sans-serif"],
-							title: ['"Nunito"', "sans-serif"],
-							body: ['"Nunito"', "sans-serif"],
-							label: ['"Nunito"', "sans-serif"],
-						},
-						fontSize: {
-							"display-lg": ["48px", { lineHeight: "56px", letterSpacing: "-0.5px", fontWeight: "700" }],
-							"display-lg-mobile": [
-								"32px",
-								{ lineHeight: "40px", letterSpacing: "-0.25px", fontWeight: "700" },
-							],
-							"headline-lg": [
-								"34px",
-								{ lineHeight: "42px", letterSpacing: "-0.25px", fontWeight: "700" },
-							],
-							"headline-lg-mobile": [
-								"26px",
-								{ lineHeight: "34px", letterSpacing: "-0.15px", fontWeight: "700" },
-							],
-							"headline-md": ["24px", { lineHeight: "32px", letterSpacing: "0px", fontWeight: "600" }],
-							"title-lg": ["20px", { lineHeight: "28px", letterSpacing: "0px", fontWeight: "600" }],
-							"title-md": ["16px", { lineHeight: "24px", letterSpacing: "0px", fontWeight: "700" }],
-							"body-lg": ["16px", { lineHeight: "26px", letterSpacing: "0px", fontWeight: "400" }],
-							"body-md": ["14px", { lineHeight: "22px", letterSpacing: "0px", fontWeight: "400" }],
-							"label-lg": ["14px", { lineHeight: "20px", letterSpacing: "0.25px", fontWeight: "700" }],
-							"label-sm": ["12px", { lineHeight: "16px", letterSpacing: "0.3px", fontWeight: "700" }],
-						},
-						transitionDuration: {
-							"state-change": "150ms",
-							"card-hover": "200ms",
-						},
-						transitionDelay: {
-							"state-change": "0ms",
-							"card-hover": "0ms",
-						},
-						transitionTimingFunction: {
-							"state-change": "ease-out",
-							"card-hover": "cubic-bezier(0.2, 0, 0, 1)",
-						},
-					},
-				},
-			};
-			if (typeof module !== "undefined") module.exports = globalThis.tailwind.config;
-		</script>
+		<script src="../assets/scripts/tailwind-config.js"></script>
 		<link
 			href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap"
 			rel="stylesheet"
@@ -115,22 +16,7 @@
 			href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
 			rel="stylesheet"
 		/>
-		<style>
-			.material-symbols-outlined,
-			.material-symbols-rounded,
-			.material-symbols-sharp,
-			.material-icons {
-				display: inline-block;
-				width: 1em;
-				height: 1em;
-				line-height: 1 !important;
-				box-sizing: content-box;
-				overflow: hidden;
-				white-space: nowrap;
-				direction: ltr;
-				vertical-align: middle;
-			}
-		</style>
+		<link rel="stylesheet" href="../assets/styles/main.css" />
 	</head>
 	<body class="bg-surface text-on-surface font-body antialiased pb-20 lg:pb-0">
 		<div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
@@ -406,7 +292,7 @@
 							>
 								<img
 									id="main-product-image"
-									src="assets/images/me-xung.jpg"
+									src="../assets/images/me-xung.jpg"
 									alt="Mè Xửng Dẻo Thiên Hương"
 									class="w-full h-full object-cover"
 								/>
@@ -415,48 +301,48 @@
 							<div id="product-thumbs" class="grid grid-cols-4 gap-gutter-sm">
 								<button
 									type="button"
-									data-thumb-src="assets/images/me-xung.jpg"
+									data-thumb-src="../assets/images/me-xung.jpg"
 									aria-label="Ảnh 1: Mè xửng cắt miếng"
 									class="thumb-btn rounded overflow-hidden border-2 border-primary aspect-[4/3] bg-surface-container-lowest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary"
 								>
 									<img
-										src="assets/images/me-xung.jpg"
+										src="../assets/images/me-xung.jpg"
 										alt="Mè xửng cắt miếng"
 										class="w-full h-full object-cover"
 									/>
 								</button>
 								<button
 									type="button"
-									data-thumb-src="assets/images/me-xung-hat-me.jpg"
+									data-thumb-src="../assets/images/me-xung-hat-me.jpg"
 									aria-label="Ảnh 2: Cận cảnh hạt mè và lạc"
 									class="thumb-btn rounded overflow-hidden border border-outline-variant aspect-[4/3] bg-surface-container-lowest hover:border-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary"
 								>
 									<img
-										src="assets/images/me-xung-hat-me.jpg"
+										src="../assets/images/me-xung-hat-me.jpg"
 										alt="Cận cảnh hạt mè và lạc"
 										class="w-full h-full object-cover"
 									/>
 								</button>
 								<button
 									type="button"
-									data-thumb-src="assets/images/hop-qua-ngu-vi.jpg"
+									data-thumb-src="../assets/images/hop-qua-ngu-vi.jpg"
 									aria-label="Ảnh 3: Hộp quà tím ánh vàng"
 									class="thumb-btn rounded overflow-hidden border border-outline-variant aspect-[4/3] bg-surface-container-lowest hover:border-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary"
 								>
 									<img
-										src="assets/images/hop-qua-ngu-vi.jpg"
+										src="../assets/images/hop-qua-ngu-vi.jpg"
 										alt="Hộp quà tím ánh vàng"
 										class="w-full h-full object-cover"
 									/>
 								</button>
 								<button
 									type="button"
-									data-thumb-src="assets/images/tra-sen.jpg"
+									data-thumb-src="../assets/images/tra-sen.jpg"
 									aria-label="Ảnh 4: Thưởng thức cùng trà sen"
 									class="thumb-btn rounded overflow-hidden border border-outline-variant aspect-[4/3] bg-surface-container-lowest hover:border-secondary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary"
 								>
 									<img
-										src="assets/images/tra-sen.jpg"
+										src="../assets/images/tra-sen.jpg"
 										alt="Thưởng thức cùng trà sen"
 										class="w-full h-full object-cover"
 									/>
@@ -491,28 +377,23 @@
 								<div class="flex items-center gap-1.5">
 									<div class="flex items-center text-secondary" aria-hidden="true">
 										<span
-											class="material-symbols-outlined text-title-md"
-											style="font-variation-settings: &quot;FILL&quot; 1"
+											class="material-symbols-outlined text-title-md icon-fill"
 											>star</span
 										>
 										<span
-											class="material-symbols-outlined text-title-md"
-											style="font-variation-settings: &quot;FILL&quot; 1"
+											class="material-symbols-outlined text-title-md icon-fill"
 											>star</span
 										>
 										<span
-											class="material-symbols-outlined text-title-md"
-											style="font-variation-settings: &quot;FILL&quot; 1"
+											class="material-symbols-outlined text-title-md icon-fill"
 											>star</span
 										>
 										<span
-											class="material-symbols-outlined text-title-md"
-											style="font-variation-settings: &quot;FILL&quot; 1"
+											class="material-symbols-outlined text-title-md icon-fill"
 											>star</span
 										>
 										<span
-											class="material-symbols-outlined text-title-md"
-											style="font-variation-settings: &quot;FILL&quot; 1"
+											class="material-symbols-outlined text-title-md icon-fill"
 											>star</span
 										>
 									</div>
@@ -934,32 +815,27 @@
 										</p>
 										<div class="flex items-center text-secondary" aria-label="5 sao">
 											<span
-												class="material-symbols-outlined text-body-md"
-												style="font-variation-settings: &quot;FILL&quot; 1"
+												class="material-symbols-outlined text-body-md icon-fill"
 												aria-hidden="true"
 												>star</span
 											>
 											<span
-												class="material-symbols-outlined text-body-md"
-												style="font-variation-settings: &quot;FILL&quot; 1"
+												class="material-symbols-outlined text-body-md icon-fill"
 												aria-hidden="true"
 												>star</span
 											>
 											<span
-												class="material-symbols-outlined text-body-md"
-												style="font-variation-settings: &quot;FILL&quot; 1"
+												class="material-symbols-outlined text-body-md icon-fill"
 												aria-hidden="true"
 												>star</span
 											>
 											<span
-												class="material-symbols-outlined text-body-md"
-												style="font-variation-settings: &quot;FILL&quot; 1"
+												class="material-symbols-outlined text-body-md icon-fill"
 												aria-hidden="true"
 												>star</span
 											>
 											<span
-												class="material-symbols-outlined text-body-md"
-												style="font-variation-settings: &quot;FILL&quot; 1"
+												class="material-symbols-outlined text-body-md icon-fill"
 												aria-hidden="true"
 												>star</span
 											>
@@ -989,32 +865,27 @@
 										</p>
 										<div class="flex items-center text-secondary" aria-label="5 sao">
 											<span
-												class="material-symbols-outlined text-body-md"
-												style="font-variation-settings: &quot;FILL&quot; 1"
+												class="material-symbols-outlined text-body-md icon-fill"
 												aria-hidden="true"
 												>star</span
 											>
 											<span
-												class="material-symbols-outlined text-body-md"
-												style="font-variation-settings: &quot;FILL&quot; 1"
+												class="material-symbols-outlined text-body-md icon-fill"
 												aria-hidden="true"
 												>star</span
 											>
 											<span
-												class="material-symbols-outlined text-body-md"
-												style="font-variation-settings: &quot;FILL&quot; 1"
+												class="material-symbols-outlined text-body-md icon-fill"
 												aria-hidden="true"
 												>star</span
 											>
 											<span
-												class="material-symbols-outlined text-body-md"
-												style="font-variation-settings: &quot;FILL&quot; 1"
+												class="material-symbols-outlined text-body-md icon-fill"
 												aria-hidden="true"
 												>star</span
 											>
 											<span
-												class="material-symbols-outlined text-body-md"
-												style="font-variation-settings: &quot;FILL&quot; 1"
+												class="material-symbols-outlined text-body-md icon-fill"
 												aria-hidden="true"
 												>star</span
 											>
@@ -1044,32 +915,27 @@
 										</p>
 										<div class="flex items-center text-secondary" aria-label="5 sao">
 											<span
-												class="material-symbols-outlined text-body-md"
-												style="font-variation-settings: &quot;FILL&quot; 1"
+												class="material-symbols-outlined text-body-md icon-fill"
 												aria-hidden="true"
 												>star</span
 											>
 											<span
-												class="material-symbols-outlined text-body-md"
-												style="font-variation-settings: &quot;FILL&quot; 1"
+												class="material-symbols-outlined text-body-md icon-fill"
 												aria-hidden="true"
 												>star</span
 											>
 											<span
-												class="material-symbols-outlined text-body-md"
-												style="font-variation-settings: &quot;FILL&quot; 1"
+												class="material-symbols-outlined text-body-md icon-fill"
 												aria-hidden="true"
 												>star</span
 											>
 											<span
-												class="material-symbols-outlined text-body-md"
-												style="font-variation-settings: &quot;FILL&quot; 1"
+												class="material-symbols-outlined text-body-md icon-fill"
 												aria-hidden="true"
 												>star</span
 											>
 											<span
-												class="material-symbols-outlined text-body-md"
-												style="font-variation-settings: &quot;FILL&quot; 1"
+												class="material-symbols-outlined text-body-md icon-fill"
 												aria-hidden="true"
 												>star</span
 											>
@@ -1109,7 +975,7 @@
 							>
 								<div class="relative aspect-[4/3] bg-surface-container overflow-hidden">
 									<img
-										src="assets/images/banh-ep-kho.png"
+										src="../assets/images/banh-ep-kho.png"
 										alt="Bánh Ép Khô Thuận An"
 										class="w-full h-full object-cover"
 									/>
@@ -1160,7 +1026,7 @@
 							>
 								<div class="relative aspect-[4/3] bg-surface-container overflow-hidden">
 									<img
-										src="assets/images/keo-cau.jpg"
+										src="../assets/images/keo-cau.jpg"
 										alt="Kẹo Cau Truyền Thống"
 										class="w-full h-full object-cover"
 									/>
@@ -1211,7 +1077,7 @@
 							>
 								<div class="relative aspect-[4/3] bg-surface-container overflow-hidden">
 									<img
-										src="assets/images/tra-sen.jpg"
+										src="../assets/images/tra-sen.jpg"
 										alt="Trà Sen Hồ Tịnh Tâm"
 										class="w-full h-full object-cover"
 									/>
@@ -1262,7 +1128,7 @@
 							>
 								<div class="relative aspect-[4/3] bg-surface-container overflow-hidden">
 									<img
-										src="assets/images/hop-qua-ngu-vi.jpg"
+										src="../assets/images/hop-qua-ngu-vi.jpg"
 										alt="Hộp Quà Ngũ Vị Cố Đô"
 										class="w-full h-full object-cover"
 									/>
@@ -1566,10 +1432,10 @@
 						sold: "Đã bán 1.420",
 						desc: "Món kẹo mè xửng truyền thống được nấu thủ công bởi các gia đình làm nghề lâu năm tại Huế, dẻo thơm vị mạch nha hòa quyện cùng mè rang và lạc bùi béo, hoàn toàn không chất bảo quản.",
 						images: [
-							"assets/images/me-xung.jpg",
-							"assets/images/me-xung-hat-me.jpg",
-							"assets/images/hop-qua-ngu-vi.jpg",
-							"assets/images/tra-sen.jpg",
+							"../assets/images/me-xung.jpg",
+							"../assets/images/me-xung-hat-me.jpg",
+							"../assets/images/hop-qua-ngu-vi.jpg",
+							"../assets/images/tra-sen.jpg",
 						],
 						options: [
 							{ label: "Hộp 250g", price: "45.000đ" },
@@ -1596,10 +1462,10 @@
 						sold: "Đã bán 1.180",
 						desc: "Bánh ép bột lọc ép mỏng trên khuôn gang nóng cùng thịt ba chỉ, trứng và hành lá, sấy giòn rụm giữ trọn hương vị đặc trưng vùng biển Thuận An.",
 						images: [
-							"assets/images/banh-ep-kho.png",
-							"assets/images/hop-qua-ngu-vi.jpg",
-							"assets/images/tra-sen.jpg",
-							"assets/images/hop-qua-ngu-vi.jpg",
+							"../assets/images/banh-ep-kho.png",
+							"../assets/images/hop-qua-ngu-vi.jpg",
+							"../assets/images/tra-sen.jpg",
+							"../assets/images/hop-qua-ngu-vi.jpg",
 						],
 						options: [
 							{ label: "Gói 200g", price: "55.000đ" },
@@ -1626,10 +1492,10 @@
 						sold: "Đã bán 520",
 						desc: "Những viên kẹo cau trắng ngần bên ngoài, vàng óng bên trong gợi nhớ ký ức tuổi thơ xứ Huế, giòn tan và ngọt dịu tự nhiên.",
 						images: [
-							"assets/images/keo-cau.jpg",
-							"assets/images/me-xung-hat-me.jpg",
-							"assets/images/hop-qua-ngu-vi.jpg",
-							"assets/images/tra-sen.jpg",
+							"../assets/images/keo-cau.jpg",
+							"../assets/images/me-xung-hat-me.jpg",
+							"../assets/images/hop-qua-ngu-vi.jpg",
+							"../assets/images/tra-sen.jpg",
 						],
 						options: [
 							{ label: "Gói 250g", price: "38.000đ" },
@@ -1655,10 +1521,10 @@
 						sold: "Đã bán 860",
 						desc: "Tré Huế lên men tự nhiên với tai heo giòn sần sật, riềng, tỏi, thính gạo và lá ổi gói trong lá chuối tươi chuẩn vị cố đô.",
 						images: [
-							"assets/images/tre-hue.png",
-							"assets/images/nem-lui.png",
-							"assets/images/mam-ruoc-hue.png",
-							"assets/images/hop-qua-ngu-vi.jpg",
+							"../assets/images/tre-hue.png",
+							"../assets/images/nem-lui.png",
+							"../assets/images/mam-ruoc-hue.png",
+							"../assets/images/hop-qua-ngu-vi.jpg",
 						],
 						options: [
 							{ label: "Xâu 5 cây (500g)", price: "120.000đ" },
@@ -1684,10 +1550,10 @@
 						sold: "Đã bán 940",
 						desc: "Nem lụi quết từ thịt heo tươi ngon bọc quanh cây sả thơm nồng, đóng gói hút chân không tiện lợi kèm nước lèo đậu phộng đậm đà.",
 						images: [
-							"assets/images/nem-lui.png",
-							"assets/images/tre-hue.png",
-							"assets/images/mam-ruoc-hue.png",
-							"assets/images/hop-qua-ngu-vi.jpg",
+							"../assets/images/nem-lui.png",
+							"../assets/images/tre-hue.png",
+							"../assets/images/mam-ruoc-hue.png",
+							"../assets/images/hop-qua-ngu-vi.jpg",
 						],
 						options: [
 							{ label: "Khay 10 cây (500g)", price: "135.000đ" },
@@ -1713,10 +1579,10 @@
 						sold: "Đã bán 1.420",
 						desc: "Mắm ruốc biển Thuận An ủ chượp theo bí quyết gia truyền, màu nâu hồng tự nhiên, dậy mùi thơm đặc trưng dùng kho thịt hay chấm trái cây đều ngon.",
 						images: [
-							"assets/images/mam-ruoc-hue.png",
-							"assets/images/tre-hue.png",
-							"assets/images/nem-lui.png",
-							"assets/images/hop-qua-ngu-vi.jpg",
+							"../assets/images/mam-ruoc-hue.png",
+							"../assets/images/tre-hue.png",
+							"../assets/images/nem-lui.png",
+							"../assets/images/hop-qua-ngu-vi.jpg",
 						],
 						options: [
 							{ label: "Hũ 300g", price: "85.000đ" },
@@ -1742,10 +1608,10 @@
 						sold: "Đã bán 730",
 						desc: "Búp trà xanh tuyển chọn được ướp công phu trong từng bông sen trắng hồ Tịnh Tâm, mang hương thơm thanh tao và hậu vị ngọt dịu.",
 						images: [
-							"assets/images/tra-sen.jpg",
-							"assets/images/tra-cung-dinh.jpg",
-							"assets/images/tra-sen.jpg",
-							"assets/images/hop-qua-ngu-vi.jpg",
+							"../assets/images/tra-sen.jpg",
+							"../assets/images/tra-cung-dinh.jpg",
+							"../assets/images/tra-sen.jpg",
+							"../assets/images/hop-qua-ngu-vi.jpg",
 						],
 						options: [
 							{ label: "Hộp 100g", price: "185.000đ" },
@@ -1771,10 +1637,10 @@
 						sold: "Đã bán 640",
 						desc: "Sự hòa quyện của 16 loại thảo dược quý xứ Huế như atiso, cúc hoa, hoài sơn, kỷ tử giúp thanh nhiệt, an thần và ngủ ngon.",
 						images: [
-							"assets/images/tra-cung-dinh.jpg",
-							"assets/images/tra-sen.jpg",
-							"assets/images/tra-sen.jpg",
-							"assets/images/hop-qua-ngu-vi.jpg",
+							"../assets/images/tra-cung-dinh.jpg",
+							"../assets/images/tra-sen.jpg",
+							"../assets/images/tra-sen.jpg",
+							"../assets/images/hop-qua-ngu-vi.jpg",
 						],
 						options: [
 							{ label: "Gói 250g", price: "160.000đ" },
@@ -1799,10 +1665,10 @@
 						sold: "Đã bán 815",
 						desc: "Cà phê Arabica & Robusta rang mộc vừa độ cho hương vị đậm đà, thích hợp pha phin truyền thống hoặc pha cà phê muối chuẩn Huế.",
 						images: [
-							"assets/images/ca-phe.jpg",
-							"assets/images/tra-sen.jpg",
-							"assets/images/hop-qua-ngu-vi.jpg",
-							"assets/images/tra-cung-dinh.jpg",
+							"../assets/images/ca-phe.jpg",
+							"../assets/images/tra-sen.jpg",
+							"../assets/images/hop-qua-ngu-vi.jpg",
+							"../assets/images/tra-cung-dinh.jpg",
 						],
 						options: [
 							{ label: "Túi 250g", price: "110.000đ" },
@@ -1828,10 +1694,10 @@
 						sold: "Đã bán 1.050",
 						desc: "Bộ quà tặng hộp gấm tím ánh vàng gồm 5 đặc sản tiêu biểu của Huế: mè xửng dẻo, trà sen, bánh ép, mắm ruốc và cà phê rang mộc.",
 						images: [
-							"assets/images/hop-qua-ngu-vi.jpg",
-							"assets/images/set-qua-tet.jpg",
-							"assets/images/hop-qua-ngu-vi.jpg",
-							"assets/images/set-qua-doanh-nghiep.jpg",
+							"../assets/images/hop-qua-ngu-vi.jpg",
+							"../assets/images/set-qua-tet.jpg",
+							"../assets/images/hop-qua-ngu-vi.jpg",
+							"../assets/images/set-qua-doanh-nghiep.jpg",
 						],
 						options: [
 							{ label: "Set Tiêu Chuẩn", price: "350.000đ" },
@@ -1857,10 +1723,10 @@
 						sold: "Đã bán 490",
 						desc: "Hộp quà phiên bản giới hạn bọc gấm cao cấp, kết hợp trà sen Tịnh Tâm, trà cung đình, mè xửng thượng hạng và mứt gừng Huế.",
 						images: [
-							"assets/images/set-qua-tet.jpg",
-							"assets/images/hop-qua-ngu-vi.jpg",
-							"assets/images/set-qua-doanh-nghiep.jpg",
-							"assets/images/hop-qua-ngu-vi.jpg",
+							"../assets/images/set-qua-tet.jpg",
+							"../assets/images/hop-qua-ngu-vi.jpg",
+							"../assets/images/set-qua-doanh-nghiep.jpg",
+							"../assets/images/hop-qua-ngu-vi.jpg",
 						],
 						options: [
 							{ label: "Hộp Hoàng Gia Tiêu Chuẩn", price: "520.000đ" },
@@ -1886,10 +1752,10 @@
 						sold: "Đã bán 380",
 						desc: "Giải pháp quà tặng tri ân khách hàng và đối tác doanh nghiệp, hỗ trợ in logo thương hiệu và tùy biến thành phần theo ngân sách.",
 						images: [
-							"assets/images/set-qua-doanh-nghiep.jpg",
-							"assets/images/set-qua-tet.jpg",
-							"assets/images/hop-qua-ngu-vi.jpg",
-							"assets/images/hop-qua-ngu-vi.jpg",
+							"../assets/images/set-qua-doanh-nghiep.jpg",
+							"../assets/images/set-qua-tet.jpg",
+							"../assets/images/hop-qua-ngu-vi.jpg",
+							"../assets/images/hop-qua-ngu-vi.jpg",
 						],
 						options: [
 							{ label: "Hộp 6 món (680k)", price: "680.000đ" },
